@@ -1,0 +1,1024 @@
+{\rtf1\ansi\ansicpg932\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;\f1\fnil\fcharset0 Menlo-Italic;}
+{\colortbl;\red255\green255\blue255;\red155\green162\blue177;\red36\green36\blue35;\red214\green85\blue98;
+\red197\green136\blue83;\red136\green185\blue102;\red81\green157\blue235;\red74\green80\blue93;\red184\green93\blue213;
+}
+{\*\expandedcolortbl;;\cssrgb\c67059\c69804\c74902;\cssrgb\c18824\c18824\c18039;\cssrgb\c87843\c42353\c45882;
+\cssrgb\c81961\c60392\c40000;\cssrgb\c59608\c76471\c47451;\cssrgb\c38039\c68627\c93725;\cssrgb\c36078\c38824\c43922;\cssrgb\c77647\c47059\c86667;
+}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 !DOCTYPE html>\
+<\cf4 \strokec4 html \cf5 \strokec5 lang\cf2 \strokec2 ="\cf6 \strokec6 ja\cf2 \strokec2 ">\
+<\cf4 \strokec4 head\cf2 \strokec2 >\
+    <\cf4 \strokec4 meta \cf5 \strokec5 charset\cf2 \strokec2 ="\cf6 \strokec6 UTF-8\cf2 \strokec2 ">\
+    <\cf4 \strokec4 meta \cf5 \strokec5 name\cf2 \strokec2 ="\cf6 \strokec6 viewport\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 content\cf2 \strokec2 ="\cf6 \strokec6 width=device-width, initial-scale=1.0\cf2 \strokec2 ">\
+    <\cf4 \strokec4 title\cf2 \strokec2 >\uc0\u21942 \u26989 \u12510 \u12531 \u12398 \u20241 \u25001 \u25152 </\cf4 \strokec4 title\cf2 \strokec2 >\
+    <\cf4 \strokec4 style\cf2 \strokec2 >\
+        \cf6 \strokec6 *\cf2 \strokec2  \{\
+            \cf4 \strokec4 margin\cf2 \strokec2 : \cf5 \strokec5 0\cf2 \strokec2 ;\
+            \cf4 \strokec4 padding\cf2 \strokec2 : \cf5 \strokec5 0\cf2 \strokec2 ;\
+            \cf4 \strokec4 box-sizing\cf2 \strokec2 : border-box;\
+        \}\
+\
+        \cf6 \strokec6 body\cf2 \strokec2  \{\
+            \cf4 \strokec4 font-family\cf2 \strokec2 : -apple-system, BlinkMacSystemFont, \cf6 \strokec6 'Segoe UI'\cf2 \strokec2 , Roboto, sans-serif;\
+            \cf4 \strokec4 background\cf2 \strokec2 : \cf7 \strokec7 linear-gradient\cf2 \strokec2 (\cf5 \strokec5 135\cf2 \strokec2 deg, #667eea \cf5 \strokec5 0\cf2 \strokec2 %, #764ba2 \cf5 \strokec5 100\cf2 \strokec2 %);\
+            \cf4 \strokec4 min-height\cf2 \strokec2 : \cf5 \strokec5 100\cf2 \strokec2 vh;\
+            \cf4 \strokec4 color\cf2 \strokec2 : #333;\
+            \cf4 \strokec4 overflow-x\cf2 \strokec2 : hidden;\
+        \}\
+\
+        \cf6 \strokec6 .container\cf2 \strokec2  \{\
+            \cf4 \strokec4 max-width\cf2 \strokec2 : \cf5 \strokec5 100\cf2 \strokec2 %;\
+            \cf4 \strokec4 margin\cf2 \strokec2 : \cf5 \strokec5 0\cf2 \strokec2  auto;\
+            \cf4 \strokec4 padding\cf2 \strokec2 : \cf5 \strokec5 10\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .header\cf2 \strokec2  \{\
+            \cf4 \strokec4 background\cf2 \strokec2 : \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 255\cf2 \strokec2 , \cf5 \strokec5 255\cf2 \strokec2 , \cf5 \strokec5 255\cf2 \strokec2 , \cf5 \strokec5 0.95\cf2 \strokec2 );\
+            \cf4 \strokec4 backdrop-filter\cf2 \strokec2 : \cf7 \strokec7 blur\cf2 \strokec2 (\cf5 \strokec5 20\cf2 \strokec2 px);\
+            \cf4 \strokec4 padding\cf2 \strokec2 : \cf5 \strokec5 20\cf2 \strokec2 px;\
+            \cf4 \strokec4 border-radius\cf2 \strokec2 : \cf5 \strokec5 20\cf2 \strokec2 px;\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 20\cf2 \strokec2 px;\
+            \cf4 \strokec4 box-shadow\cf2 \strokec2 : \cf5 \strokec5 0\cf2 \strokec2  \cf5 \strokec5 8\cf2 \strokec2 px \cf5 \strokec5 32\cf2 \strokec2 px \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0.1\cf2 \strokec2 );\
+            \cf4 \strokec4 text-align\cf2 \strokec2 : center;\
+        \}\
+\
+        \cf6 \strokec6 .header h1\cf2 \strokec2  \{\
+            \cf4 \strokec4 color\cf2 \strokec2 : #4a5568;\
+            \cf4 \strokec4 font-size\cf2 \strokec2 : \cf5 \strokec5 24\cf2 \strokec2 px;\
+            \cf4 \strokec4 font-weight\cf2 \strokec2 : \cf5 \strokec5 700\cf2 \strokec2 ;\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 5\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .header p\cf2 \strokec2  \{\
+            \cf4 \strokec4 color\cf2 \strokec2 : #718096;\
+            \cf4 \strokec4 font-size\cf2 \strokec2 : \cf5 \strokec5 14\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .tabs\cf2 \strokec2  \{\
+            \cf4 \strokec4 display\cf2 \strokec2 : flex;\
+            \cf4 \strokec4 background\cf2 \strokec2 : \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 255\cf2 \strokec2 , \cf5 \strokec5 255\cf2 \strokec2 , \cf5 \strokec5 255\cf2 \strokec2 , \cf5 \strokec5 0.9\cf2 \strokec2 );\
+            \cf4 \strokec4 border-radius\cf2 \strokec2 : \cf5 \strokec5 15\cf2 \strokec2 px;\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 20\cf2 \strokec2 px;\
+            \cf4 \strokec4 overflow\cf2 \strokec2 : hidden;\
+            \cf4 \strokec4 box-shadow\cf2 \strokec2 : \cf5 \strokec5 0\cf2 \strokec2  \cf5 \strokec5 4\cf2 \strokec2 px \cf5 \strokec5 20\cf2 \strokec2 px \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0.1\cf2 \strokec2 );\
+        \}\
+\
+        \cf6 \strokec6 .tab\cf2 \strokec2  \{\
+            \cf4 \strokec4 flex\cf2 \strokec2 : \cf5 \strokec5 1\cf2 \strokec2 ;\
+            \cf4 \strokec4 padding\cf2 \strokec2 : \cf5 \strokec5 15\cf2 \strokec2 px;\
+            \cf4 \strokec4 text-align\cf2 \strokec2 : center;\
+            \cf4 \strokec4 cursor\cf2 \strokec2 : pointer;\
+            \cf4 \strokec4 transition\cf2 \strokec2 : all \cf5 \strokec5 0.3\cf2 \strokec2 s ease;\
+            \cf4 \strokec4 font-weight\cf2 \strokec2 : \cf5 \strokec5 600\cf2 \strokec2 ;\
+            \cf4 \strokec4 background\cf2 \strokec2 : transparent;\
+            \cf4 \strokec4 border\cf2 \strokec2 : none;\
+            \cf4 \strokec4 font-size\cf2 \strokec2 : \cf5 \strokec5 16\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .tab.active\cf2 \strokec2  \{\
+            \cf4 \strokec4 background\cf2 \strokec2 : \cf7 \strokec7 linear-gradient\cf2 \strokec2 (\cf5 \strokec5 135\cf2 \strokec2 deg, #667eea, #764ba2);\
+            \cf4 \strokec4 color\cf2 \strokec2 : white;\
+        \}\
+\
+        \cf6 \strokec6 .tab:not\cf2 \strokec2 (\cf6 \strokec6 .active\cf2 \strokec2 ) \{\
+            \cf4 \strokec4 color\cf2 \strokec2 : #4a5568;\
+        \}\
+\
+        \cf6 \strokec6 .tab:hover:not\cf2 \strokec2 (\cf6 \strokec6 .active\cf2 \strokec2 ) \{\
+            \cf4 \strokec4 background\cf2 \strokec2 : \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 102\cf2 \strokec2 , \cf5 \strokec5 126\cf2 \strokec2 , \cf5 \strokec5 234\cf2 \strokec2 , \cf5 \strokec5 0.1\cf2 \strokec2 );\
+        \}\
+\
+        \cf6 \strokec6 .content\cf2 \strokec2  \{\
+            \cf4 \strokec4 background\cf2 \strokec2 : \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 255\cf2 \strokec2 , \cf5 \strokec5 255\cf2 \strokec2 , \cf5 \strokec5 255\cf2 \strokec2 , \cf5 \strokec5 0.95\cf2 \strokec2 );\
+            \cf4 \strokec4 backdrop-filter\cf2 \strokec2 : \cf7 \strokec7 blur\cf2 \strokec2 (\cf5 \strokec5 20\cf2 \strokec2 px);\
+            \cf4 \strokec4 border-radius\cf2 \strokec2 : \cf5 \strokec5 20\cf2 \strokec2 px;\
+            \cf4 \strokec4 padding\cf2 \strokec2 : \cf5 \strokec5 20\cf2 \strokec2 px;\
+            \cf4 \strokec4 box-shadow\cf2 \strokec2 : \cf5 \strokec5 0\cf2 \strokec2  \cf5 \strokec5 8\cf2 \strokec2 px \cf5 \strokec5 32\cf2 \strokec2 px \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0.1\cf2 \strokec2 );\
+            \cf4 \strokec4 min-height\cf2 \strokec2 : \cf5 \strokec5 400\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .tab-content\cf2 \strokec2  \{\
+            \cf4 \strokec4 display\cf2 \strokec2 : none;\
+        \}\
+\
+        \cf6 \strokec6 .tab-content.active\cf2 \strokec2  \{\
+            \cf4 \strokec4 display\cf2 \strokec2 : block;\
+            \cf4 \strokec4 animation\cf2 \strokec2 : fadeIn \cf5 \strokec5 0.3\cf2 \strokec2 s ease;\
+        \}\
+\
+        \cf5 \strokec5 @keyframes fadeIn\cf2 \strokec2  \{\
+            \cf6 \strokec6 from\cf2 \strokec2  \{ \cf4 \strokec4 opacity\cf2 \strokec2 : \cf5 \strokec5 0\cf2 \strokec2 ; \cf4 \strokec4 transform\cf2 \strokec2 : \cf7 \strokec7 translateY\cf2 \strokec2 (\cf5 \strokec5 10\cf2 \strokec2 px); \}\
+            \cf6 \strokec6 to\cf2 \strokec2  \{ \cf4 \strokec4 opacity\cf2 \strokec2 : \cf5 \strokec5 1\cf2 \strokec2 ; \cf4 \strokec4 transform\cf2 \strokec2 : \cf7 \strokec7 translateY\cf2 \strokec2 (\cf5 \strokec5 0\cf2 \strokec2 ); \}\
+        \}\
+\
+        \cf6 \strokec6 .form-group\cf2 \strokec2  \{\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 20\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .form-group label\cf2 \strokec2  \{\
+            \cf4 \strokec4 display\cf2 \strokec2 : block;\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 8\cf2 \strokec2 px;\
+            \cf4 \strokec4 font-weight\cf2 \strokec2 : \cf5 \strokec5 600\cf2 \strokec2 ;\
+            \cf4 \strokec4 color\cf2 \strokec2 : #4a5568;\
+        \}\
+\
+        \cf6 \strokec6 .form-group input\cf2 \strokec2 ,\cf6 \strokec6 \
+        .form-group textarea\cf2 \strokec2 ,\cf6 \strokec6 \
+        .form-group select\cf2 \strokec2  \{\
+            \cf4 \strokec4 width\cf2 \strokec2 : \cf5 \strokec5 100\cf2 \strokec2 %;\
+            \cf4 \strokec4 padding\cf2 \strokec2 : \cf5 \strokec5 12\cf2 \strokec2 px \cf5 \strokec5 16\cf2 \strokec2 px;\
+            \cf4 \strokec4 border\cf2 \strokec2 : \cf5 \strokec5 2\cf2 \strokec2 px solid #e2e8f0;\
+            \cf4 \strokec4 border-radius\cf2 \strokec2 : \cf5 \strokec5 12\cf2 \strokec2 px;\
+            \cf4 \strokec4 font-size\cf2 \strokec2 : \cf5 \strokec5 16\cf2 \strokec2 px;\
+            \cf4 \strokec4 transition\cf2 \strokec2 : all \cf5 \strokec5 0.3\cf2 \strokec2 s ease;\
+            \cf4 \strokec4 background\cf2 \strokec2 : white;\
+        \}\
+\
+        \cf6 \strokec6 .form-group input:focus\cf2 \strokec2 ,\cf6 \strokec6 \
+        .form-group textarea:focus\cf2 \strokec2 ,\cf6 \strokec6 \
+        .form-group select:focus\cf2 \strokec2  \{\
+            \cf4 \strokec4 outline\cf2 \strokec2 : none;\
+            \cf4 \strokec4 border-color\cf2 \strokec2 : #667eea;\
+            \cf4 \strokec4 box-shadow\cf2 \strokec2 : \cf5 \strokec5 0\cf2 \strokec2  \cf5 \strokec5 0\cf2 \strokec2  \cf5 \strokec5 0\cf2 \strokec2  \cf5 \strokec5 3\cf2 \strokec2 px \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 102\cf2 \strokec2 , \cf5 \strokec5 126\cf2 \strokec2 , \cf5 \strokec5 234\cf2 \strokec2 , \cf5 \strokec5 0.1\cf2 \strokec2 );\
+        \}\
+\
+        \cf6 \strokec6 .form-group textarea\cf2 \strokec2  \{\
+            \cf4 \strokec4 resize\cf2 \strokec2 : vertical;\
+            \cf4 \strokec4 min-height\cf2 \strokec2 : \cf5 \strokec5 80\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .btn\cf2 \strokec2  \{\
+            \cf4 \strokec4 background\cf2 \strokec2 : \cf7 \strokec7 linear-gradient\cf2 \strokec2 (\cf5 \strokec5 135\cf2 \strokec2 deg, #667eea, #764ba2);\
+            \cf4 \strokec4 color\cf2 \strokec2 : white;\
+            \cf4 \strokec4 border\cf2 \strokec2 : none;\
+            \cf4 \strokec4 padding\cf2 \strokec2 : \cf5 \strokec5 15\cf2 \strokec2 px \cf5 \strokec5 30\cf2 \strokec2 px;\
+            \cf4 \strokec4 border-radius\cf2 \strokec2 : \cf5 \strokec5 12\cf2 \strokec2 px;\
+            \cf4 \strokec4 font-size\cf2 \strokec2 : \cf5 \strokec5 16\cf2 \strokec2 px;\
+            \cf4 \strokec4 font-weight\cf2 \strokec2 : \cf5 \strokec5 600\cf2 \strokec2 ;\
+            \cf4 \strokec4 cursor\cf2 \strokec2 : pointer;\
+            \cf4 \strokec4 transition\cf2 \strokec2 : all \cf5 \strokec5 0.3\cf2 \strokec2 s ease;\
+            \cf4 \strokec4 width\cf2 \strokec2 : \cf5 \strokec5 100\cf2 \strokec2 %;\
+            \cf4 \strokec4 margin-top\cf2 \strokec2 : \cf5 \strokec5 10\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .btn:hover\cf2 \strokec2  \{\
+            \cf4 \strokec4 transform\cf2 \strokec2 : \cf7 \strokec7 translateY\cf2 \strokec2 (\cf5 \strokec5 -2\cf2 \strokec2 px);\
+            \cf4 \strokec4 box-shadow\cf2 \strokec2 : \cf5 \strokec5 0\cf2 \strokec2  \cf5 \strokec5 8\cf2 \strokec2 px \cf5 \strokec5 25\cf2 \strokec2 px \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 102\cf2 \strokec2 , \cf5 \strokec5 126\cf2 \strokec2 , \cf5 \strokec5 234\cf2 \strokec2 , \cf5 \strokec5 0.3\cf2 \strokec2 );\
+        \}\
+\
+        \cf6 \strokec6 .btn:active\cf2 \strokec2  \{\
+            \cf4 \strokec4 transform\cf2 \strokec2 : \cf7 \strokec7 translateY\cf2 \strokec2 (\cf5 \strokec5 0\cf2 \strokec2 );\
+        \}\
+\
+        \cf6 \strokec6 .btn:disabled\cf2 \strokec2  \{\
+            \cf4 \strokec4 opacity\cf2 \strokec2 : \cf5 \strokec5 0.6\cf2 \strokec2 ;\
+            \cf4 \strokec4 cursor\cf2 \strokec2 : not-allowed;\
+            \cf4 \strokec4 transform\cf2 \strokec2 : none;\
+        \}\
+\
+        \cf6 \strokec6 .location-btn\cf2 \strokec2  \{\
+            \cf4 \strokec4 background\cf2 \strokec2 : \cf7 \strokec7 linear-gradient\cf2 \strokec2 (\cf5 \strokec5 135\cf2 \strokec2 deg, #48bb78, #38a169);\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 10\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .location-btn:hover\cf2 \strokec2  \{\
+            \cf4 \strokec4 box-shadow\cf2 \strokec2 : \cf5 \strokec5 0\cf2 \strokec2  \cf5 \strokec5 8\cf2 \strokec2 px \cf5 \strokec5 25\cf2 \strokec2 px \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 72\cf2 \strokec2 , \cf5 \strokec5 187\cf2 \strokec2 , \cf5 \strokec5 120\cf2 \strokec2 , \cf5 \strokec5 0.3\cf2 \strokec2 );\
+        \}\
+\
+        \cf6 \strokec6 .spot-card\cf2 \strokec2  \{\
+            \cf4 \strokec4 background\cf2 \strokec2 : white;\
+            \cf4 \strokec4 border-radius\cf2 \strokec2 : \cf5 \strokec5 16\cf2 \strokec2 px;\
+            \cf4 \strokec4 padding\cf2 \strokec2 : \cf5 \strokec5 20\cf2 \strokec2 px;\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 15\cf2 \strokec2 px;\
+            \cf4 \strokec4 box-shadow\cf2 \strokec2 : \cf5 \strokec5 0\cf2 \strokec2  \cf5 \strokec5 4\cf2 \strokec2 px \cf5 \strokec5 20\cf2 \strokec2 px \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0.05\cf2 \strokec2 );\
+            \cf4 \strokec4 border\cf2 \strokec2 : \cf5 \strokec5 1\cf2 \strokec2 px solid #f1f5f9;\
+            \cf4 \strokec4 transition\cf2 \strokec2 : all \cf5 \strokec5 0.3\cf2 \strokec2 s ease;\
+        \}\
+\
+        \cf6 \strokec6 .spot-card:hover\cf2 \strokec2  \{\
+            \cf4 \strokec4 transform\cf2 \strokec2 : \cf7 \strokec7 translateY\cf2 \strokec2 (\cf5 \strokec5 -2\cf2 \strokec2 px);\
+            \cf4 \strokec4 box-shadow\cf2 \strokec2 : \cf5 \strokec5 0\cf2 \strokec2  \cf5 \strokec5 8\cf2 \strokec2 px \cf5 \strokec5 30\cf2 \strokec2 px \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0.1\cf2 \strokec2 );\
+        \}\
+\
+        \cf6 \strokec6 .spot-header\cf2 \strokec2  \{\
+            \cf4 \strokec4 display\cf2 \strokec2 : flex;\
+            \cf4 \strokec4 justify-content\cf2 \strokec2 : space-between;\
+            \cf4 \strokec4 align-items\cf2 \strokec2 : flex-start;\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 10\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .spot-name\cf2 \strokec2  \{\
+            \cf4 \strokec4 font-size\cf2 \strokec2 : \cf5 \strokec5 18\cf2 \strokec2 px;\
+            \cf4 \strokec4 font-weight\cf2 \strokec2 : \cf5 \strokec5 700\cf2 \strokec2 ;\
+            \cf4 \strokec4 color\cf2 \strokec2 : #2d3748;\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 5\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .spot-type\cf2 \strokec2  \{\
+            \cf4 \strokec4 background\cf2 \strokec2 : \cf7 \strokec7 linear-gradient\cf2 \strokec2 (\cf5 \strokec5 135\cf2 \strokec2 deg, #667eea, #764ba2);\
+            \cf4 \strokec4 color\cf2 \strokec2 : white;\
+            \cf4 \strokec4 padding\cf2 \strokec2 : \cf5 \strokec5 4\cf2 \strokec2 px \cf5 \strokec5 12\cf2 \strokec2 px;\
+            \cf4 \strokec4 border-radius\cf2 \strokec2 : \cf5 \strokec5 20\cf2 \strokec2 px;\
+            \cf4 \strokec4 font-size\cf2 \strokec2 : \cf5 \strokec5 12\cf2 \strokec2 px;\
+            \cf4 \strokec4 font-weight\cf2 \strokec2 : \cf5 \strokec5 600\cf2 \strokec2 ;\
+        \}\
+\
+        \cf6 \strokec6 .spot-info\cf2 \strokec2  \{\
+            \cf4 \strokec4 color\cf2 \strokec2 : #718096;\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 8\cf2 \strokec2 px;\
+            \cf4 \strokec4 font-size\cf2 \strokec2 : \cf5 \strokec5 14\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .spot-description\cf2 \strokec2  \{\
+            \cf4 \strokec4 color\cf2 \strokec2 : #4a5568;\
+            \cf4 \strokec4 line-height\cf2 \strokec2 : \cf5 \strokec5 1.5\cf2 \strokec2 ;\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 10\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .spot-meta\cf2 \strokec2  \{\
+            \cf4 \strokec4 display\cf2 \strokec2 : flex;\
+            \cf4 \strokec4 justify-content\cf2 \strokec2 : space-between;\
+            \cf4 \strokec4 align-items\cf2 \strokec2 : center;\
+            \cf4 \strokec4 font-size\cf2 \strokec2 : \cf5 \strokec5 12\cf2 \strokec2 px;\
+            \cf4 \strokec4 color\cf2 \strokec2 : #a0aec0;\
+        \}\
+\
+        \cf6 \strokec6 .rating\cf2 \strokec2  \{\
+            \cf4 \strokec4 color\cf2 \strokec2 : #f6ad55;\
+        \}\
+\
+        \cf6 \strokec6 .status-message\cf2 \strokec2  \{\
+            \cf4 \strokec4 padding\cf2 \strokec2 : \cf5 \strokec5 12\cf2 \strokec2 px \cf5 \strokec5 16\cf2 \strokec2 px;\
+            \cf4 \strokec4 border-radius\cf2 \strokec2 : \cf5 \strokec5 12\cf2 \strokec2 px;\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 15\cf2 \strokec2 px;\
+            \cf4 \strokec4 font-weight\cf2 \strokec2 : \cf5 \strokec5 500\cf2 \strokec2 ;\
+        \}\
+\
+        \cf6 \strokec6 .status-success\cf2 \strokec2  \{\
+            \cf4 \strokec4 background\cf2 \strokec2 : \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 72\cf2 \strokec2 , \cf5 \strokec5 187\cf2 \strokec2 , \cf5 \strokec5 120\cf2 \strokec2 , \cf5 \strokec5 0.1\cf2 \strokec2 );\
+            \cf4 \strokec4 color\cf2 \strokec2 : #2f855a;\
+            \cf4 \strokec4 border\cf2 \strokec2 : \cf5 \strokec5 1\cf2 \strokec2 px solid \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 72\cf2 \strokec2 , \cf5 \strokec5 187\cf2 \strokec2 , \cf5 \strokec5 120\cf2 \strokec2 , \cf5 \strokec5 0.2\cf2 \strokec2 );\
+        \}\
+\
+        \cf6 \strokec6 .status-error\cf2 \strokec2  \{\
+            \cf4 \strokec4 background\cf2 \strokec2 : \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 245\cf2 \strokec2 , \cf5 \strokec5 101\cf2 \strokec2 , \cf5 \strokec5 101\cf2 \strokec2 , \cf5 \strokec5 0.1\cf2 \strokec2 );\
+            \cf4 \strokec4 color\cf2 \strokec2 : #c53030;\
+            \cf4 \strokec4 border\cf2 \strokec2 : \cf5 \strokec5 1\cf2 \strokec2 px solid \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 245\cf2 \strokec2 , \cf5 \strokec5 101\cf2 \strokec2 , \cf5 \strokec5 101\cf2 \strokec2 , \cf5 \strokec5 0.2\cf2 \strokec2 );\
+        \}\
+\
+        \cf6 \strokec6 .map-container\cf2 \strokec2  \{\
+            \cf4 \strokec4 height\cf2 \strokec2 : \cf5 \strokec5 400\cf2 \strokec2 px;\
+            \cf4 \strokec4 width\cf2 \strokec2 : \cf5 \strokec5 100\cf2 \strokec2 %;\
+            \cf4 \strokec4 border-radius\cf2 \strokec2 : \cf5 \strokec5 16\cf2 \strokec2 px;\
+            \cf4 \strokec4 overflow\cf2 \strokec2 : hidden;\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 20\cf2 \strokec2 px;\
+            \cf4 \strokec4 box-shadow\cf2 \strokec2 : \cf5 \strokec5 0\cf2 \strokec2  \cf5 \strokec5 4\cf2 \strokec2 px \cf5 \strokec5 20\cf2 \strokec2 px \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0\cf2 \strokec2 , \cf5 \strokec5 0.1\cf2 \strokec2 );\
+        \}\
+\
+        \cf6 \strokec6 .map-controls\cf2 \strokec2  \{\
+            \cf4 \strokec4 display\cf2 \strokec2 : flex;\
+            \cf4 \strokec4 gap\cf2 \strokec2 : \cf5 \strokec5 10\cf2 \strokec2 px;\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 15\cf2 \strokec2 px;\
+            \cf4 \strokec4 flex-wrap\cf2 \strokec2 : wrap;\
+        \}\
+\
+        \cf6 \strokec6 .map-control-btn\cf2 \strokec2  \{\
+            \cf4 \strokec4 background\cf2 \strokec2 : white;\
+            \cf4 \strokec4 border\cf2 \strokec2 : \cf5 \strokec5 2\cf2 \strokec2 px solid #e2e8f0;\
+            \cf4 \strokec4 padding\cf2 \strokec2 : \cf5 \strokec5 8\cf2 \strokec2 px \cf5 \strokec5 16\cf2 \strokec2 px;\
+            \cf4 \strokec4 border-radius\cf2 \strokec2 : \cf5 \strokec5 20\cf2 \strokec2 px;\
+            \cf4 \strokec4 font-size\cf2 \strokec2 : \cf5 \strokec5 14\cf2 \strokec2 px;\
+            \cf4 \strokec4 cursor\cf2 \strokec2 : pointer;\
+            \cf4 \strokec4 transition\cf2 \strokec2 : all \cf5 \strokec5 0.3\cf2 \strokec2 s ease;\
+            \cf4 \strokec4 display\cf2 \strokec2 : flex;\
+            \cf4 \strokec4 align-items\cf2 \strokec2 : center;\
+            \cf4 \strokec4 gap\cf2 \strokec2 : \cf5 \strokec5 5\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .map-control-btn:hover\cf2 \strokec2  \{\
+            \cf4 \strokec4 border-color\cf2 \strokec2 : #667eea;\
+            \cf4 \strokec4 background\cf2 \strokec2 : \cf7 \strokec7 rgba\cf2 \strokec2 (\cf5 \strokec5 102\cf2 \strokec2 , \cf5 \strokec5 126\cf2 \strokec2 , \cf5 \strokec5 234\cf2 \strokec2 , \cf5 \strokec5 0.1\cf2 \strokec2 );\
+        \}\
+\
+        \cf6 \strokec6 .map-control-btn.active\cf2 \strokec2  \{\
+            \cf4 \strokec4 background\cf2 \strokec2 : \cf7 \strokec7 linear-gradient\cf2 \strokec2 (\cf5 \strokec5 135\cf2 \strokec2 deg, #667eea, #764ba2);\
+            \cf4 \strokec4 color\cf2 \strokec2 : white;\
+            \cf4 \strokec4 border-color\cf2 \strokec2 : #667eea;\
+        \}\
+\
+        \cf6 \strokec6 .info-window\cf2 \strokec2  \{\
+            \cf4 \strokec4 max-width\cf2 \strokec2 : \cf5 \strokec5 300\cf2 \strokec2 px;\
+            \cf4 \strokec4 padding\cf2 \strokec2 : \cf5 \strokec5 10\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .info-window h4\cf2 \strokec2  \{\
+            \cf4 \strokec4 margin\cf2 \strokec2 : \cf5 \strokec5 0\cf2 \strokec2  \cf5 \strokec5 0\cf2 \strokec2  \cf5 \strokec5 8\cf2 \strokec2 px \cf5 \strokec5 0\cf2 \strokec2 ;\
+            \cf4 \strokec4 color\cf2 \strokec2 : #2d3748;\
+            \cf4 \strokec4 font-size\cf2 \strokec2 : \cf5 \strokec5 16\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .info-window .type-badge\cf2 \strokec2  \{\
+            \cf4 \strokec4 background\cf2 \strokec2 : \cf7 \strokec7 linear-gradient\cf2 \strokec2 (\cf5 \strokec5 135\cf2 \strokec2 deg, #667eea, #764ba2);\
+            \cf4 \strokec4 color\cf2 \strokec2 : white;\
+            \cf4 \strokec4 padding\cf2 \strokec2 : \cf5 \strokec5 2\cf2 \strokec2 px \cf5 \strokec5 8\cf2 \strokec2 px;\
+            \cf4 \strokec4 border-radius\cf2 \strokec2 : \cf5 \strokec5 12\cf2 \strokec2 px;\
+            \cf4 \strokec4 font-size\cf2 \strokec2 : \cf5 \strokec5 11\cf2 \strokec2 px;\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 8\cf2 \strokec2 px;\
+            \cf4 \strokec4 display\cf2 \strokec2 : inline-block;\
+        \}\
+\
+        \cf6 \strokec6 .info-window .rating\cf2 \strokec2  \{\
+            \cf4 \strokec4 color\cf2 \strokec2 : #f6ad55;\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 5\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .info-window .description\cf2 \strokec2  \{\
+            \cf4 \strokec4 font-size\cf2 \strokec2 : \cf5 \strokec5 12\cf2 \strokec2 px;\
+            \cf4 \strokec4 color\cf2 \strokec2 : #4a5568;\
+            \cf4 \strokec4 line-height\cf2 \strokec2 : \cf5 \strokec5 1.4\cf2 \strokec2 ;\
+            \cf4 \strokec4 margin-bottom\cf2 \strokec2 : \cf5 \strokec5 8\cf2 \strokec2 px;\
+        \}\
+\
+        \cf6 \strokec6 .info-window .address\cf2 \strokec2  \{\
+            \cf4 \strokec4 font-size\cf2 \strokec2 : \cf5 \strokec5 11\cf2 \strokec2 px;\
+            \cf4 \strokec4 color\cf2 \strokec2 : #718096;\
+        \}\
+\
+        \cf5 \strokec5 @media \cf2 \strokec2 (\cf4 \strokec4 max-width\cf2 \strokec2 :\cf5 \strokec5  480px\cf2 \strokec2 ) \{\
+            \cf6 \strokec6 .container\cf2 \strokec2  \{\
+                \cf4 \strokec4 padding\cf2 \strokec2 : \cf5 \strokec5 5\cf2 \strokec2 px;\
+            \}\
+            \
+            \cf6 \strokec6 .header h1\cf2 \strokec2  \{\
+                \cf4 \strokec4 font-size\cf2 \strokec2 : \cf5 \strokec5 20\cf2 \strokec2 px;\
+            \}\
+            \
+            \cf6 \strokec6 .tab\cf2 \strokec2  \{\
+                \cf4 \strokec4 padding\cf2 \strokec2 : \cf5 \strokec5 12\cf2 \strokec2 px \cf5 \strokec5 8\cf2 \strokec2 px;\
+                \cf4 \strokec4 font-size\cf2 \strokec2 : \cf5 \strokec5 14\cf2 \strokec2 px;\
+            \}\
+            \
+            \cf6 \strokec6 .content\cf2 \strokec2  \{\
+                \cf4 \strokec4 padding\cf2 \strokec2 : \cf5 \strokec5 15\cf2 \strokec2 px;\
+            \}\
+        \}\
+    </\cf4 \strokec4 style\cf2 \strokec2 >\
+</\cf4 \strokec4 head\cf2 \strokec2 >\
+<\cf4 \strokec4 body\cf2 \strokec2 >\
+    <\cf4 \strokec4 div \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 container\cf2 \strokec2 ">\
+        <\cf4 \strokec4 div \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 header\cf2 \strokec2 ">\
+            <\cf4 \strokec4 h1\cf2 \strokec2 >\uc0\u55356 \u57314  \u21942 \u26989 \u12510 \u12531 \u12398 \u20241 \u25001 \u25152 </\cf4 \strokec4 h1\cf2 \strokec2 >\
+            <\cf4 \strokec4 p\cf2 \strokec2 >\uc0\u24555 \u36969 \u12394 \u20241 \u25001 \u12473 \u12509 \u12483 \u12488 \u12434 \u20849 \u26377 \u12375 \u12424 \u12358 </\cf4 \strokec4 p\cf2 \strokec2 >\
+        </\cf4 \strokec4 div\cf2 \strokec2 >\
+\
+        <\cf4 \strokec4 div \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 tabs\cf2 \strokec2 ">\
+            <\cf4 \strokec4 button \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 tab active\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 onclick\cf2 \strokec2 ="\cf6 \strokec6 switchTab('map')\cf2 \strokec2 ">\uc0\u55357 \u56826 \u65039  \u12510 \u12483 \u12503 \u34920 \u31034 </\cf4 \strokec4 button\cf2 \strokec2 >\
+            <\cf4 \strokec4 button \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 tab\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 onclick\cf2 \strokec2 ="\cf6 \strokec6 switchTab('post')\cf2 \strokec2 ">\uc0\u9999 \u65039  \u25237 \u31295 \u12377 \u12427 </\cf4 \strokec4 button\cf2 \strokec2 >\
+            <\cf4 \strokec4 button \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 tab\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 onclick\cf2 \strokec2 ="\cf6 \strokec6 switchTab('list')\cf2 \strokec2 ">\uc0\u55357 \u56525  \u12473 \u12509 \u12483 \u12488 \u19968 \u35239 </\cf4 \strokec4 button\cf2 \strokec2 >\
+        </\cf4 \strokec4 div\cf2 \strokec2 >\
+\
+        <\cf4 \strokec4 div \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 content\cf2 \strokec2 ">\
+            
+\f1\i \cf8 \strokec8 <!-- \uc0\u12510 \u12483 \u12503 \u34920 \u31034 \u12479 \u12502  -->
+\f0\i0 \cf2 \strokec2 \
+            <\cf4 \strokec4 div \cf5 \strokec5 id\cf2 \strokec2 ="\cf6 \strokec6 map-tab\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 tab-content active\cf2 \strokec2 ">\
+                <\cf4 \strokec4 div \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 map-controls\cf2 \strokec2 ">\
+                    <\cf4 \strokec4 button \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 map-control-btn active\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 onclick\cf2 \strokec2 ="\cf6 \strokec6 showAllSpots()\cf2 \strokec2 ">\
+                        \uc0\u55357 \u56525  \u20840 \u12390 \u34920 \u31034 \
+                    </\cf4 \strokec4 button\cf2 \strokec2 >\
+                    <\cf4 \strokec4 button \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 map-control-btn\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 onclick\cf2 \strokec2 ="\cf6 \strokec6 filterByType('\uc0\u12459 \u12501 \u12455 ')\cf2 \strokec2 ">\
+                        \uc0\u9749  \u12459 \u12501 \u12455 \
+                    </\cf4 \strokec4 button\cf2 \strokec2 >\
+                    <\cf4 \strokec4 button \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 map-control-btn\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 onclick\cf2 \strokec2 ="\cf6 \strokec6 filterByType('\uc0\u12501 \u12449 \u12473 \u12488 \u12501 \u12540 \u12489 ')\cf2 \strokec2 ">\
+                        \uc0\u55356 \u57172  \u12501 \u12449 \u12473 \u12488 \u12501 \u12540 \u12489 \
+                    </\cf4 \strokec4 button\cf2 \strokec2 >\
+                    <\cf4 \strokec4 button \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 map-control-btn\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 onclick\cf2 \strokec2 ="\cf6 \strokec6 filterByType('\uc0\u20844 \u22290 ')\cf2 \strokec2 ">\
+                        \uc0\u55356 \u57139  \u20844 \u22290 \
+                    </\cf4 \strokec4 button\cf2 \strokec2 >\
+                    <\cf4 \strokec4 button \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 map-control-btn\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 onclick\cf2 \strokec2 ="\cf6 \strokec6 getCurrentLocationOnMap()\cf2 \strokec2 ">\
+                        \uc0\u55357 \u56525  \u29694 \u22312 \u22320 \
+                    </\cf4 \strokec4 button\cf2 \strokec2 >\
+                </\cf4 \strokec4 div\cf2 \strokec2 >\
+                <\cf4 \strokec4 div \cf5 \strokec5 id\cf2 \strokec2 ="\cf6 \strokec6 map\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 map-container\cf2 \strokec2 "></\cf4 \strokec4 div\cf2 \strokec2 >\
+                <\cf4 \strokec4 div \cf5 \strokec5 id\cf2 \strokec2 ="\cf6 \strokec6 map-status\cf2 \strokec2 "></\cf4 \strokec4 div\cf2 \strokec2 >\
+            </\cf4 \strokec4 div\cf2 \strokec2 >\
+\
+            
+\f1\i \cf8 \strokec8 <!-- \uc0\u25237 \u31295 \u12479 \u12502  -->
+\f0\i0 \cf2 \strokec2 \
+            <\cf4 \strokec4 div \cf5 \strokec5 id\cf2 \strokec2 ="\cf6 \strokec6 post-tab\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 tab-content\cf2 \strokec2 ">\
+                <\cf4 \strokec4 div \cf5 \strokec5 id\cf2 \strokec2 ="\cf6 \strokec6 status-message\cf2 \strokec2 "></\cf4 \strokec4 div\cf2 \strokec2 >\
+                \
+                <\cf4 \strokec4 form \cf5 \strokec5 id\cf2 \strokec2 ="\cf6 \strokec6 spot-form\cf2 \strokec2 ">\
+                    <\cf4 \strokec4 div \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 form-group\cf2 \strokec2 ">\
+                        <\cf4 \strokec4 label \cf5 \strokec5 for\cf2 \strokec2 ="\cf6 \strokec6 spot-name\cf2 \strokec2 ">\uc0\u12473 \u12509 \u12483 \u12488 \u21517  *</\cf4 \strokec4 label\cf2 \strokec2 >\
+                        <\cf4 \strokec4 input \cf5 \strokec5 type\cf2 \strokec2 ="\cf6 \strokec6 text\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 id\cf2 \strokec2 ="\cf6 \strokec6 spot-name\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 placeholder\cf2 \strokec2 ="\cf6 \strokec6 \uc0\u20363 \u65306 \u9675 \u9675 \u39365 \u21069 \u12459 \u12501 \u12455 \cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 required\cf2 \strokec2 >\
+                    </\cf4 \strokec4 div\cf2 \strokec2 >\
+\
+                    <\cf4 \strokec4 div \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 form-group\cf2 \strokec2 ">\
+                        <\cf4 \strokec4 label \cf5 \strokec5 for\cf2 \strokec2 ="\cf6 \strokec6 spot-type\cf2 \strokec2 ">\uc0\u12459 \u12486 \u12468 \u12522 \u12540  *</\cf4 \strokec4 label\cf2 \strokec2 >\
+                        <\cf4 \strokec4 select \cf5 \strokec5 id\cf2 \strokec2 ="\cf6 \strokec6 spot-type\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 required\cf2 \strokec2 >\
+                            <\cf4 \strokec4 option \cf5 \strokec5 value\cf2 \strokec2 ="">\uc0\u36984 \u25246 \u12375 \u12390 \u12367 \u12384 \u12373 \u12356 </\cf4 \strokec4 option\cf2 \strokec2 >\
+                            <\cf4 \strokec4 option \cf5 \strokec5 value\cf2 \strokec2 ="\cf6 \strokec6 \uc0\u12459 \u12501 \u12455 \cf2 \strokec2 ">\uc0\u9749  \u12459 \u12501 \u12455 </\cf4 \strokec4 option\cf2 \strokec2 >\
+                            <\cf4 \strokec4 option \cf5 \strokec5 value\cf2 \strokec2 ="\cf6 \strokec6 \uc0\u12501 \u12449 \u12473 \u12488 \u12501 \u12540 \u12489 \cf2 \strokec2 ">\uc0\u55356 \u57172  \u12501 \u12449 \u12473 \u12488 \u12501 \u12540 \u12489 </\cf4 \strokec4 option\cf2 \strokec2 >\
+                            <\cf4 \strokec4 option \cf5 \strokec5 value\cf2 \strokec2 ="\cf6 \strokec6 \uc0\u12467 \u12531 \u12499 \u12491 \cf2 \strokec2 ">\uc0\u55356 \u57322  \u12467 \u12531 \u12499 \u12491 </\cf4 \strokec4 option\cf2 \strokec2 >\
+                            <\cf4 \strokec4 option \cf5 \strokec5 value\cf2 \strokec2 ="\cf6 \strokec6 \uc0\u20844 \u22290 \cf2 \strokec2 ">\uc0\u55356 \u57139  \u20844 \u22290 </\cf4 \strokec4 option\cf2 \strokec2 >\
+                            <\cf4 \strokec4 option \cf5 \strokec5 value\cf2 \strokec2 ="\cf6 \strokec6 \uc0\u22259 \u26360 \u39208 \cf2 \strokec2 ">\uc0\u55357 \u56538  \u22259 \u26360 \u39208 </\cf4 \strokec4 option\cf2 \strokec2 >\
+                            <\cf4 \strokec4 option \cf5 \strokec5 value\cf2 \strokec2 ="\cf6 \strokec6 \uc0\u12507 \u12486 \u12523 \u12525 \u12499 \u12540 \cf2 \strokec2 ">\uc0\u55356 \u57320  \u12507 \u12486 \u12523 \u12525 \u12499 \u12540 </\cf4 \strokec4 option\cf2 \strokec2 >\
+                            <\cf4 \strokec4 option \cf5 \strokec5 value\cf2 \strokec2 ="\cf6 \strokec6 \uc0\u12381 \u12398 \u20182 \cf2 \strokec2 ">\uc0\u55356 \u57314  \u12381 \u12398 \u20182 </\cf4 \strokec4 option\cf2 \strokec2 >\
+                        </\cf4 \strokec4 select\cf2 \strokec2 >\
+                    </\cf4 \strokec4 div\cf2 \strokec2 >\
+\
+                    <\cf4 \strokec4 div \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 form-group\cf2 \strokec2 ">\
+                        <\cf4 \strokec4 label \cf5 \strokec5 for\cf2 \strokec2 ="\cf6 \strokec6 spot-address\cf2 \strokec2 ">\uc0\u20303 \u25152 </\cf4 \strokec4 label\cf2 \strokec2 >\
+                        <\cf4 \strokec4 input \cf5 \strokec5 type\cf2 \strokec2 ="\cf6 \strokec6 text\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 id\cf2 \strokec2 ="\cf6 \strokec6 spot-address\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 placeholder\cf2 \strokec2 ="\cf6 \strokec6 \uc0\u20363 \u65306 \u26481 \u20140 \u37117 \u28171 \u35895 \u21306 ...\cf2 \strokec2 ">\
+                        <\cf4 \strokec4 button \cf5 \strokec5 type\cf2 \strokec2 ="\cf6 \strokec6 button\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 btn location-btn\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 onclick\cf2 \strokec2 ="\cf6 \strokec6 getCurrentLocation()\cf2 \strokec2 ">\
+                            \uc0\u55357 \u56525  \u29694 \u22312 \u22320 \u12434 \u21462 \u24471 \
+                        </\cf4 \strokec4 button\cf2 \strokec2 >\
+                    </\cf4 \strokec4 div\cf2 \strokec2 >\
+\
+                    <\cf4 \strokec4 div \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 form-group\cf2 \strokec2 ">\
+                        <\cf4 \strokec4 label\cf2 \strokec2 >\uc0\u20301 \u32622 \u24773 \u22577  (\u32239 \u24230 \u12539 \u32076 \u24230 )</\cf4 \strokec4 label\cf2 \strokec2 >\
+                        <\cf4 \strokec4 div \cf5 \strokec5 style\cf2 \strokec2 ="\cf6 \strokec6 display: flex; gap: 10px;\cf2 \strokec2 ">\
+                            <\cf4 \strokec4 input \cf5 \strokec5 type\cf2 \strokec2 ="\cf6 \strokec6 number\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 id\cf2 \strokec2 ="\cf6 \strokec6 spot-lat\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 placeholder\cf2 \strokec2 ="\cf6 \strokec6 \uc0\u32239 \u24230 \cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 step\cf2 \strokec2 ="\cf6 \strokec6 any\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 style\cf2 \strokec2 ="\cf6 \strokec6 flex: 1;\cf2 \strokec2 ">\
+                            <\cf4 \strokec4 input \cf5 \strokec5 type\cf2 \strokec2 ="\cf6 \strokec6 number\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 id\cf2 \strokec2 ="\cf6 \strokec6 spot-lng\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 placeholder\cf2 \strokec2 ="\cf6 \strokec6 \uc0\u32076 \u24230 \cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 step\cf2 \strokec2 ="\cf6 \strokec6 any\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 style\cf2 \strokec2 ="\cf6 \strokec6 flex: 1;\cf2 \strokec2 ">\
+                        </\cf4 \strokec4 div\cf2 \strokec2 >\
+                    </\cf4 \strokec4 div\cf2 \strokec2 >\
+\
+                    <\cf4 \strokec4 div \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 form-group\cf2 \strokec2 ">\
+                        <\cf4 \strokec4 label \cf5 \strokec5 for\cf2 \strokec2 ="\cf6 \strokec6 spot-description\cf2 \strokec2 ">\uc0\u35443 \u32048 \u24773 \u22577  *</\cf4 \strokec4 label\cf2 \strokec2 >\
+                        <\cf4 \strokec4 textarea \cf5 \strokec5 id\cf2 \strokec2 ="\cf6 \strokec6 spot-description\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 placeholder\cf2 \strokec2 ="\cf6 \strokec6 Wi-Fi\uc0\u12289 \u38651 \u28304 \u12289 \u21942 \u26989 \u26178 \u38291 \u12289 \u12362 \u12377 \u12377 \u12417 \u12509 \u12452 \u12531 \u12488 \u12394 \u12393 \cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 required\cf2 \strokec2 ></\cf4 \strokec4 textarea\cf2 \strokec2 >\
+                    </\cf4 \strokec4 div\cf2 \strokec2 >\
+\
+                    <\cf4 \strokec4 div \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 form-group\cf2 \strokec2 ">\
+                        <\cf4 \strokec4 label \cf5 \strokec5 for\cf2 \strokec2 ="\cf6 \strokec6 spot-rating\cf2 \strokec2 ">\uc0\u35413 \u20385  *</\cf4 \strokec4 label\cf2 \strokec2 >\
+                        <\cf4 \strokec4 select \cf5 \strokec5 id\cf2 \strokec2 ="\cf6 \strokec6 spot-rating\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 required\cf2 \strokec2 >\
+                            <\cf4 \strokec4 option \cf5 \strokec5 value\cf2 \strokec2 ="">\uc0\u35413 \u20385 \u12434 \u36984 \u25246 </\cf4 \strokec4 option\cf2 \strokec2 >\
+                            <\cf4 \strokec4 option \cf5 \strokec5 value\cf2 \strokec2 ="\cf6 \strokec6 5\cf2 \strokec2 ">\uc0\u11088 \u11088 \u11088 \u11088 \u11088  \u26368 \u39640 </\cf4 \strokec4 option\cf2 \strokec2 >\
+                            <\cf4 \strokec4 option \cf5 \strokec5 value\cf2 \strokec2 ="\cf6 \strokec6 4\cf2 \strokec2 ">\uc0\u11088 \u11088 \u11088 \u11088  \u12392 \u12390 \u12418 \u33391 \u12356 </\cf4 \strokec4 option\cf2 \strokec2 >\
+                            <\cf4 \strokec4 option \cf5 \strokec5 value\cf2 \strokec2 ="\cf6 \strokec6 3\cf2 \strokec2 ">\uc0\u11088 \u11088 \u11088  \u33391 \u12356 </\cf4 \strokec4 option\cf2 \strokec2 >\
+                            <\cf4 \strokec4 option \cf5 \strokec5 value\cf2 \strokec2 ="\cf6 \strokec6 2\cf2 \strokec2 ">\uc0\u11088 \u11088  \u26222 \u36890 </\cf4 \strokec4 option\cf2 \strokec2 >\
+                            <\cf4 \strokec4 option \cf5 \strokec5 value\cf2 \strokec2 ="\cf6 \strokec6 1\cf2 \strokec2 ">\uc0\u11088  \u12356 \u12414 \u12356 \u12385 </\cf4 \strokec4 option\cf2 \strokec2 >\
+                        </\cf4 \strokec4 select\cf2 \strokec2 >\
+                    </\cf4 \strokec4 div\cf2 \strokec2 >\
+\
+                    <\cf4 \strokec4 button \cf5 \strokec5 type\cf2 \strokec2 ="\cf6 \strokec6 submit\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 btn\cf2 \strokec2 ">\uc0\u55357 \u56960  \u25237 \u31295 \u12377 \u12427 </\cf4 \strokec4 button\cf2 \strokec2 >\
+                </\cf4 \strokec4 form\cf2 \strokec2 >\
+            </\cf4 \strokec4 div\cf2 \strokec2 >\
+\
+            
+\f1\i \cf8 \strokec8 <!-- \uc0\u12473 \u12509 \u12483 \u12488 \u19968 \u35239 \u12479 \u12502  -->
+\f0\i0 \cf2 \strokec2 \
+            <\cf4 \strokec4 div \cf5 \strokec5 id\cf2 \strokec2 ="\cf6 \strokec6 list-tab\cf2 \strokec2 "\cf4 \strokec4  \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 tab-content\cf2 \strokec2 ">\
+                <\cf4 \strokec4 div \cf5 \strokec5 id\cf2 \strokec2 ="\cf6 \strokec6 spots-container\cf2 \strokec2 ">\
+                    <\cf4 \strokec4 div \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 empty-state\cf2 \strokec2 ">\
+                        <\cf4 \strokec4 div \cf5 \strokec5 class\cf2 \strokec2 ="\cf6 \strokec6 empty-state-icon\cf2 \strokec2 ">\uc0\u55357 \u56525 </\cf4 \strokec4 div\cf2 \strokec2 >\
+                        <\cf4 \strokec4 p\cf2 \strokec2 >\uc0\u12414 \u12384 \u20241 \u25001 \u12473 \u12509 \u12483 \u12488 \u12364 \u25237 \u31295 \u12373 \u12428 \u12390 \u12356 \u12414 \u12379 \u12435 \u12290 <\cf4 \strokec4 br\cf2 \strokec2 >\uc0\u26368 \u21021 \u12398 \u25237 \u31295 \u32773 \u12395 \u12394 \u12426 \u12414 \u12375 \u12423 \u12358 \u65281 </\cf4 \strokec4 p\cf2 \strokec2 >\
+                    </\cf4 \strokec4 div\cf2 \strokec2 >\
+                </\cf4 \strokec4 div\cf2 \strokec2 >\
+            </\cf4 \strokec4 div\cf2 \strokec2 >\
+        </\cf4 \strokec4 div\cf2 \strokec2 >\
+    </\cf4 \strokec4 div\cf2 \strokec2 >\
+\
+    
+\f1\i \cf8 \strokec8 <!-- Google Maps API -->
+\f0\i0 \cf2 \strokec2 \
+    <\cf4 \strokec4 script \cf5 \strokec5 async\cf4 \strokec4  \cf5 \strokec5 defer\cf4 \strokec4  \
+        \cf5 \strokec5 src\cf2 \strokec2 ="\cf6 \strokec6 https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap&libraries=geometry\cf2 \strokec2 ">\
+    </\cf4 \strokec4 script\cf2 \strokec2 >\
+\
+    <\cf4 \strokec4 script\cf2 \strokec2 >\
+        
+\f1\i \cf8 \strokec8 // \uc0\u12450 \u12503 \u12522 \u12465 \u12540 \u12471 \u12519 \u12531 \u12398 \u12487 \u12540 \u12479 \u31649 \u29702 
+\f0\i0 \cf2 \strokec2 \
+        \cf9 \strokec9 let\cf2 \strokec2  restSpots \cf7 \strokec7 =\cf2 \strokec2  \cf5 \strokec5 JSON\cf2 \strokec2 .\cf7 \strokec7 parse\cf2 \strokec2 (\cf7 \strokec7 localStorage\cf2 \strokec2 .\cf7 \strokec7 getItem\cf2 \strokec2 (\cf6 \strokec6 'restSpots'\cf2 \strokec2 )) \cf7 \strokec7 ||\cf2 \strokec2  [];\
+        \cf9 \strokec9 let\cf2 \strokec2  map;\
+        \cf9 \strokec9 let\cf2 \strokec2  markers \cf7 \strokec7 =\cf2 \strokec2  [];\
+        \cf9 \strokec9 let\cf2 \strokec2  infoWindow;\
+        \cf9 \strokec9 let\cf2 \strokec2  userLocationMarker;\
+\
+        
+\f1\i \cf8 \strokec8 // Google Maps\uc0\u21021 \u26399 \u21270 
+\f0\i0 \cf2 \strokec2 \
+        \cf9 \strokec9 function\cf2 \strokec2  \cf7 \strokec7 initMap\cf2 \strokec2 () \{\
+            
+\f1\i \cf8 \strokec8 // \uc0\u12487 \u12501 \u12457 \u12523 \u12488 \u12399 \u26481 \u20140 \u39365 \u21608 \u36794 
+\f0\i0 \cf2 \strokec2 \
+            \cf9 \strokec9 const\cf2 \strokec2  defaultLocation \cf7 \strokec7 =\cf2 \strokec2  \{ \cf4 \strokec4 lat\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 35.6812\cf2 \strokec2 , \cf4 \strokec4 lng\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 139.7671\cf2 \strokec2  \};\
+            \
+            map \cf7 \strokec7 =\cf2 \strokec2  \cf9 \strokec9 new\cf2 \strokec2  \cf5 \strokec5 google\cf2 \strokec2 .\cf5 \strokec5 maps\cf2 \strokec2 .\cf5 \strokec5 Map\cf2 \strokec2 (\cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'map'\cf2 \strokec2 ), \{\
+                \cf4 \strokec4 zoom\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 12\cf2 \strokec2 ,\
+                \cf4 \strokec4 center\cf7 \strokec7 :\cf2 \strokec2  defaultLocation,\
+                \cf4 \strokec4 styles\cf7 \strokec7 :\cf2 \strokec2  [\
+                    \{\
+                        \cf4 \strokec4 featureType\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 'poi'\cf2 \strokec2 ,\
+                        \cf4 \strokec4 elementType\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 'labels'\cf2 \strokec2 ,\
+                        \cf4 \strokec4 stylers\cf7 \strokec7 :\cf2 \strokec2  [\{ \cf4 \strokec4 visibility\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 'off'\cf2 \strokec2  \}]\
+                    \}\
+                ]\
+            \});\
+\
+            infoWindow \cf7 \strokec7 =\cf2 \strokec2  \cf9 \strokec9 new\cf2 \strokec2  \cf5 \strokec5 google\cf2 \strokec2 .\cf5 \strokec5 maps\cf2 \strokec2 .\cf5 \strokec5 InfoWindow\cf2 \strokec2 ();\
+            \
+            
+\f1\i \cf8 \strokec8 // \uc0\u26082 \u23384 \u12398 \u12473 \u12509 \u12483 \u12488 \u12434 \u12510 \u12483 \u12503 \u12395 \u34920 \u31034 
+\f0\i0 \cf2 \strokec2 \
+            \cf7 \strokec7 displaySpotsOnMap\cf2 \strokec2 ();\
+            \
+            
+\f1\i \cf8 \strokec8 // \uc0\u12510 \u12483 \u12503 \u12463 \u12522 \u12483 \u12463 \u12391 \u26032 \u12375 \u12356 \u12473 \u12509 \u12483 \u12488 \u36861 \u21152 \u65288 \u38283 \u30330 \u26178 \u20415 \u21033 \u27231 \u33021 \u65289 
+\f0\i0 \cf2 \strokec2 \
+            map.\cf7 \strokec7 addListener\cf2 \strokec2 (\cf6 \strokec6 'click'\cf2 \strokec2 , (event) \cf7 \strokec7 =>\cf2 \strokec2  \{\
+                \cf9 \strokec9 if\cf2 \strokec2  (\cf7 \strokec7 confirm\cf2 \strokec2 (\cf6 \strokec6 '\uc0\u12371 \u12398 \u22580 \u25152 \u12395 \u26032 \u12375 \u12356 \u12473 \u12509 \u12483 \u12488 \u12434 \u36861 \u21152 \u12375 \u12414 \u12377 \u12363 \u65311 '\cf2 \strokec2 )) \{\
+                    \cf9 \strokec9 const\cf2 \strokec2  lat \cf7 \strokec7 =\cf2 \strokec2  event.latLng.\cf7 \strokec7 lat\cf2 \strokec2 ();\
+                    \cf9 \strokec9 const\cf2 \strokec2  lng \cf7 \strokec7 =\cf2 \strokec2  event.latLng.\cf7 \strokec7 lng\cf2 \strokec2 ();\
+                    \
+                    
+\f1\i \cf8 \strokec8 // \uc0\u25237 \u31295 \u12479 \u12502 \u12395 \u31227 \u21205 \u12375 \u12390 \u24231 \u27161 \u12434 \u35373 \u23450 
+\f0\i0 \cf2 \strokec2 \
+                    \cf7 \strokec7 switchTab\cf2 \strokec2 (\cf6 \strokec6 'post'\cf2 \strokec2 );\
+                    \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 querySelector\cf2 \strokec2 (\cf6 \strokec6 '[onclick="switchTab(\\'post\\')"]'\cf2 \strokec2 ).\cf7 \strokec7 click\cf2 \strokec2 ();\
+                    \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'spot-lat'\cf2 \strokec2 ).value \cf7 \strokec7 =\cf2 \strokec2  lat.\cf7 \strokec7 toFixed\cf2 \strokec2 (\cf5 \strokec5 6\cf2 \strokec2 );\
+                    \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'spot-lng'\cf2 \strokec2 ).value \cf7 \strokec7 =\cf2 \strokec2  lng.\cf7 \strokec7 toFixed\cf2 \strokec2 (\cf5 \strokec5 6\cf2 \strokec2 );\
+                    \
+                    
+\f1\i \cf8 \strokec8 // \uc0\u20303 \u25152 \u12434 \u36870 \u12472 \u12458 \u12467 \u12540 \u12487 \u12451 \u12531 \u12464 \u12391 \u21462 \u24471 
+\f0\i0 \cf2 \strokec2 \
+                    \cf7 \strokec7 reverseGeocode\cf2 \strokec2 (lat, lng);\
+                \}\
+            \});\
+        \}\
+\
+        
+\f1\i \cf8 \strokec8 // \uc0\u36870 \u12472 \u12458 \u12467 \u12540 \u12487 \u12451 \u12531 \u12464 \u65288 \u24231 \u27161 \u12363 \u12425 \u20303 \u25152 \u12434 \u21462 \u24471 \u65289 
+\f0\i0 \cf2 \strokec2 \
+        \cf9 \strokec9 function\cf2 \strokec2  \cf7 \strokec7 reverseGeocode\cf2 \strokec2 (lat, lng) \{\
+            \cf9 \strokec9 const\cf2 \strokec2  geocoder \cf7 \strokec7 =\cf2 \strokec2  \cf9 \strokec9 new\cf2 \strokec2  \cf5 \strokec5 google\cf2 \strokec2 .\cf5 \strokec5 maps\cf2 \strokec2 .\cf5 \strokec5 Geocoder\cf2 \strokec2 ();\
+            \cf9 \strokec9 const\cf2 \strokec2  latlng \cf7 \strokec7 =\cf2 \strokec2  \{ \cf4 \strokec4 lat\cf7 \strokec7 :\cf2 \strokec2  lat, \cf4 \strokec4 lng\cf7 \strokec7 :\cf2 \strokec2  lng \};\
+            \
+            geocoder.\cf7 \strokec7 geocode\cf2 \strokec2 (\{ \cf4 \strokec4 location\cf7 \strokec7 :\cf2 \strokec2  latlng \}, (results, status) \cf7 \strokec7 =>\cf2 \strokec2  \{\
+                \cf9 \strokec9 if\cf2 \strokec2  (status \cf7 \strokec7 ===\cf2 \strokec2  \cf6 \strokec6 'OK'\cf2 \strokec2  \cf7 \strokec7 &&\cf2 \strokec2  results[\cf5 \strokec5 0\cf2 \strokec2 ]) \{\
+                    \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'spot-address'\cf2 \strokec2 ).value \cf7 \strokec7 =\cf2 \strokec2  results[\cf5 \strokec5 0\cf2 \strokec2 ].formatted_address;\
+                \} \cf9 \strokec9 else\cf2 \strokec2  \{\
+                    \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'spot-address'\cf2 \strokec2 ).value \cf7 \strokec7 =\cf2 \strokec2  `\cf6 \strokec6 \uc0\u32239 \u24230 : \cf2 \strokec2 $\{lat.toFixed(6)\}\cf6 \strokec6 , \uc0\u32076 \u24230 : \cf2 \strokec2 $\{lng.toFixed(6)\}`;\
+                \}\
+            \});\
+        \}\
+\
+        
+\f1\i \cf8 \strokec8 // \uc0\u12473 \u12509 \u12483 \u12488 \u12434 \u12510 \u12483 \u12503 \u19978 \u12395 \u34920 \u31034 
+\f0\i0 \cf2 \strokec2 \
+        \cf9 \strokec9 function\cf2 \strokec2  \cf7 \strokec7 displaySpotsOnMap\cf2 \strokec2 () \{\
+            
+\f1\i \cf8 \strokec8 // \uc0\u26082 \u23384 \u12398 \u12510 \u12540 \u12459 \u12540 \u12434 \u12463 \u12522 \u12450 
+\f0\i0 \cf2 \strokec2 \
+            markers.\cf7 \strokec7 forEach\cf2 \strokec2 (marker \cf7 \strokec7 =>\cf2 \strokec2  marker.\cf7 \strokec7 setMap\cf2 \strokec2 (\cf9 \strokec9 null\cf2 \strokec2 ));\
+            markers \cf7 \strokec7 =\cf2 \strokec2  [];\
+\
+            restSpots.\cf7 \strokec7 forEach\cf2 \strokec2 (spot \cf7 \strokec7 =>\cf2 \strokec2  \{\
+                \cf9 \strokec9 if\cf2 \strokec2  (spot.lat \cf7 \strokec7 &&\cf2 \strokec2  spot.lng) \{\
+                    \cf9 \strokec9 const\cf2 \strokec2  marker \cf7 \strokec7 =\cf2 \strokec2  \cf7 \strokec7 createMarker\cf2 \strokec2 (spot);\
+                    markers.\cf7 \strokec7 push\cf2 \strokec2 (marker);\
+                \}\
+            \});\
+        \}\
+\
+        
+\f1\i \cf8 \strokec8 // \uc0\u12510 \u12540 \u12459 \u12540 \u20316 \u25104 
+\f0\i0 \cf2 \strokec2 \
+        \cf9 \strokec9 function\cf2 \strokec2  \cf7 \strokec7 createMarker\cf2 \strokec2 (spot) \{\
+            
+\f1\i \cf8 \strokec8 // \uc0\u12459 \u12486 \u12468 \u12522 \u12540 \u12395 \u24540 \u12376 \u12383 \u12510 \u12540 \u12459 \u12540 \u12450 \u12452 \u12467 \u12531 
+\f0\i0 \cf2 \strokec2 \
+            \cf9 \strokec9 const\cf2 \strokec2  icons \cf7 \strokec7 =\cf2 \strokec2  \{\
+                \cf4 \strokec4 '\uc0\u12459 \u12501 \u12455 '\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 '\uc0\u9749 '\cf2 \strokec2 ,\
+                \cf4 \strokec4 '\uc0\u12501 \u12449 \u12473 \u12488 \u12501 \u12540 \u12489 '\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 '\uc0\u55356 \u57172 '\cf2 \strokec2 ,\
+                \cf4 \strokec4 '\uc0\u12467 \u12531 \u12499 \u12491 '\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 '\uc0\u55356 \u57322 '\cf2 \strokec2 ,\
+                \cf4 \strokec4 '\uc0\u20844 \u22290 '\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 '\uc0\u55356 \u57139 '\cf2 \strokec2 ,\
+                \cf4 \strokec4 '\uc0\u22259 \u26360 \u39208 '\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 '\uc0\u55357 \u56538 '\cf2 \strokec2 ,\
+                \cf4 \strokec4 '\uc0\u12507 \u12486 \u12523 \u12525 \u12499 \u12540 '\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 '\uc0\u55356 \u57320 '\cf2 \strokec2 ,\
+                \cf4 \strokec4 '\uc0\u12381 \u12398 \u20182 '\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 '\uc0\u55357 \u56525 '\cf2 \strokec2 \
+            \};\
+\
+            
+\f1\i \cf8 \strokec8 // \uc0\u12459 \u12473 \u12479 \u12512 \u12510 \u12540 \u12459 \u12540 \u12450 \u12452 \u12467 \u12531 \u20316 \u25104 
+\f0\i0 \cf2 \strokec2 \
+            \cf9 \strokec9 const\cf2 \strokec2  icon \cf7 \strokec7 =\cf2 \strokec2  \{\
+                \cf4 \strokec4 url\cf7 \strokec7 :\cf2 \strokec2  `\cf6 \strokec6 data:image/svg+xml,\cf2 \strokec2 $\{encodeURIComponent(`\
+                    <svg width="40" height="50" viewBox="0 0 40 50" xmlns="http://www.w3.org/2000/svg">\
+                        <defs>\
+                            <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">\
+                                <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />\
+                                <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />\
+                            </linearGradient>\
+                        </defs>\
+                        <path d="M20 0C8.954 0 0 8.954 0 20s20 30 20 30 20-18.954 20-30S31.046 0 20 0z" fill="url(#grad)"/>\
+                        <circle cx="20" cy="20" r="12" fill="white"/>\
+                        <text x="20" y="26" text-anchor="middle" font-size="16">$\{icons[spot.type] || '\uc0\u55357 \u56525 '\}</text>\
+                    </svg>\
+                `)\}`,\
+                \cf4 \strokec4 scaledSize\cf7 \strokec7 :\cf2 \strokec2  \cf9 \strokec9 new\cf2 \strokec2  \cf5 \strokec5 google\cf2 \strokec2 .\cf5 \strokec5 maps\cf2 \strokec2 .\cf5 \strokec5 Size\cf2 \strokec2 (\cf5 \strokec5 40\cf2 \strokec2 , \cf5 \strokec5 50\cf2 \strokec2 ),\
+                \cf4 \strokec4 anchor\cf7 \strokec7 :\cf2 \strokec2  \cf9 \strokec9 new\cf2 \strokec2  \cf5 \strokec5 google\cf2 \strokec2 .\cf5 \strokec5 maps\cf2 \strokec2 .\cf5 \strokec5 Point\cf2 \strokec2 (\cf5 \strokec5 20\cf2 \strokec2 , \cf5 \strokec5 50\cf2 \strokec2 )\
+            \};\
+\
+            \cf9 \strokec9 const\cf2 \strokec2  marker \cf7 \strokec7 =\cf2 \strokec2  \cf9 \strokec9 new\cf2 \strokec2  \cf5 \strokec5 google\cf2 \strokec2 .\cf5 \strokec5 maps\cf2 \strokec2 .\cf5 \strokec5 Marker\cf2 \strokec2 (\{\
+                \cf4 \strokec4 position\cf7 \strokec7 :\cf2 \strokec2  \{ \cf4 \strokec4 lat\cf7 \strokec7 :\cf2 \strokec2  spot.lat, \cf4 \strokec4 lng\cf7 \strokec7 :\cf2 \strokec2  spot.lng \},\
+                \cf4 \strokec4 map\cf7 \strokec7 :\cf2 \strokec2  map,\
+                \cf4 \strokec4 title\cf7 \strokec7 :\cf2 \strokec2  spot.name,\
+                \cf4 \strokec4 icon\cf7 \strokec7 :\cf2 \strokec2  icon\
+            \});\
+\
+            
+\f1\i \cf8 \strokec8 // \uc0\u24773 \u22577 \u12454 \u12451 \u12531 \u12489 \u12454 \u12398 \u20869 \u23481 
+\f0\i0 \cf2 \strokec2 \
+            \cf9 \strokec9 const\cf2 \strokec2  infoContent \cf7 \strokec7 =\cf2 \strokec2  `\cf6 \strokec6 \
+\cf2 \strokec2                 <div class="info-window">\
+\pard\pardeftab720\partightenfactor0
+\cf6 \strokec6                     <h4>\cf2 \strokec2 $\{spot.name\}\cf6 \strokec6 </h4>\
+                    <div class="type-badge">\cf2 \strokec2 $\{spot.type\}\cf6 \strokec6 </div>\
+                    <div class="rating">\cf2 \strokec2 $\{'\uc0\u11088 '.repeat(spot.rating)\}\cf6 \strokec6 </div>\
+                    <div class="description">\cf2 \strokec2 $\{spot.description\}\cf6 \strokec6 </div>\
+                    <div class="address">\uc0\u55357 \u56525  \cf2 \strokec2 $\{spot.address\}\cf6 \strokec6 </div>\
+\pard\pardeftab720\partightenfactor0
+\cf2 \strokec2                 </div>\
+\pard\pardeftab720\partightenfactor0
+\cf6 \strokec6             \cf2 \strokec2 `;\
+\
+            marker.\cf7 \strokec7 addListener\cf2 \strokec2 (\cf6 \strokec6 'click'\cf2 \strokec2 , () \cf7 \strokec7 =>\cf2 \strokec2  \{\
+                infoWindow.\cf7 \strokec7 setContent\cf2 \strokec2 (infoContent);\
+                infoWindow.\cf7 \strokec7 open\cf2 \strokec2 (map, marker);\
+            \});\
+\
+            \cf9 \strokec9 return\cf2 \strokec2  marker;\
+        \}\
+\
+        
+\f1\i \cf8 \strokec8 // \uc0\u20840 \u12390 \u12398 \u12473 \u12509 \u12483 \u12488 \u12434 \u34920 \u31034 
+\f0\i0 \cf2 \strokec2 \
+        \cf9 \strokec9 function\cf2 \strokec2  \cf7 \strokec7 showAllSpots\cf2 \strokec2 () \{\
+            
+\f1\i \cf8 \strokec8 // \uc0\u12508 \u12479 \u12531 \u12398 \u12450 \u12463 \u12486 \u12451 \u12502 \u29366 \u24907 \u12434 \u26356 \u26032 
+\f0\i0 \cf2 \strokec2 \
+            \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 querySelectorAll\cf2 \strokec2 (\cf6 \strokec6 '.map-control-btn'\cf2 \strokec2 ).\cf7 \strokec7 forEach\cf2 \strokec2 (btn \cf7 \strokec7 =>\cf2 \strokec2  btn.classList.\cf7 \strokec7 remove\cf2 \strokec2 (\cf6 \strokec6 'active'\cf2 \strokec2 ));\
+            event.target.classList.\cf7 \strokec7 add\cf2 \strokec2 (\cf6 \strokec6 'active'\cf2 \strokec2 );\
+            \
+            \cf7 \strokec7 displaySpotsOnMap\cf2 \strokec2 ();\
+            \
+            \cf9 \strokec9 if\cf2 \strokec2  (markers.length \cf7 \strokec7 >\cf2 \strokec2  \cf5 \strokec5 0\cf2 \strokec2 ) \{\
+                
+\f1\i \cf8 \strokec8 // \uc0\u20840 \u12510 \u12540 \u12459 \u12540 \u12364 \u35211 \u12360 \u12427 \u12424 \u12358 \u12395 \u22320 \u22259 \u12434 \u35519 \u25972 
+\f0\i0 \cf2 \strokec2 \
+                \cf9 \strokec9 const\cf2 \strokec2  bounds \cf7 \strokec7 =\cf2 \strokec2  \cf9 \strokec9 new\cf2 \strokec2  \cf5 \strokec5 google\cf2 \strokec2 .\cf5 \strokec5 maps\cf2 \strokec2 .\cf5 \strokec5 LatLngBounds\cf2 \strokec2 ();\
+                markers.\cf7 \strokec7 forEach\cf2 \strokec2 (marker \cf7 \strokec7 =>\cf2 \strokec2  bounds.\cf7 \strokec7 extend\cf2 \strokec2 (marker.\cf7 \strokec7 getPosition\cf2 \strokec2 ()));\
+                map.\cf7 \strokec7 fitBounds\cf2 \strokec2 (bounds);\
+            \}\
+        \}\
+\
+        
+\f1\i \cf8 \strokec8 // \uc0\u12479 \u12452 \u12503 \u21029 \u12501 \u12451 \u12523 \u12479 \u12540 
+\f0\i0 \cf2 \strokec2 \
+        \cf9 \strokec9 function\cf2 \strokec2  \cf7 \strokec7 filterByType\cf2 \strokec2 (type) \{\
+            
+\f1\i \cf8 \strokec8 // \uc0\u12508 \u12479 \u12531 \u12398 \u12450 \u12463 \u12486 \u12451 \u12502 \u29366 \u24907 \u12434 \u26356 \u26032 
+\f0\i0 \cf2 \strokec2 \
+            \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 querySelectorAll\cf2 \strokec2 (\cf6 \strokec6 '.map-control-btn'\cf2 \strokec2 ).\cf7 \strokec7 forEach\cf2 \strokec2 (btn \cf7 \strokec7 =>\cf2 \strokec2  btn.classList.\cf7 \strokec7 remove\cf2 \strokec2 (\cf6 \strokec6 'active'\cf2 \strokec2 ));\
+            event.target.classList.\cf7 \strokec7 add\cf2 \strokec2 (\cf6 \strokec6 'active'\cf2 \strokec2 );\
+            \
+            
+\f1\i \cf8 \strokec8 // \uc0\u26082 \u23384 \u12398 \u12510 \u12540 \u12459 \u12540 \u12434 \u12463 \u12522 \u12450 
+\f0\i0 \cf2 \strokec2 \
+            markers.\cf7 \strokec7 forEach\cf2 \strokec2 (marker \cf7 \strokec7 =>\cf2 \strokec2  marker.\cf7 \strokec7 setMap\cf2 \strokec2 (\cf9 \strokec9 null\cf2 \strokec2 ));\
+            markers \cf7 \strokec7 =\cf2 \strokec2  [];\
+\
+            
+\f1\i \cf8 \strokec8 // \uc0\u25351 \u23450 \u12373 \u12428 \u12383 \u12479 \u12452 \u12503 \u12398 \u12473 \u12509 \u12483 \u12488 \u12398 \u12415 \u34920 \u31034 
+\f0\i0 \cf2 \strokec2 \
+            \cf9 \strokec9 const\cf2 \strokec2  filteredSpots \cf7 \strokec7 =\cf2 \strokec2  restSpots.\cf7 \strokec7 filter\cf2 \strokec2 (spot \cf7 \strokec7 =>\cf2 \strokec2  spot.type \cf7 \strokec7 ===\cf2 \strokec2  type);\
+            filteredSpots.\cf7 \strokec7 forEach\cf2 \strokec2 (spot \cf7 \strokec7 =>\cf2 \strokec2  \{\
+                \cf9 \strokec9 if\cf2 \strokec2  (spot.lat \cf7 \strokec7 &&\cf2 \strokec2  spot.lng) \{\
+                    \cf9 \strokec9 const\cf2 \strokec2  marker \cf7 \strokec7 =\cf2 \strokec2  \cf7 \strokec7 createMarker\cf2 \strokec2 (spot);\
+                    markers.\cf7 \strokec7 push\cf2 \strokec2 (marker);\
+                \}\
+            \});\
+\
+            \cf9 \strokec9 if\cf2 \strokec2  (markers.length \cf7 \strokec7 >\cf2 \strokec2  \cf5 \strokec5 0\cf2 \strokec2 ) \{\
+                \cf9 \strokec9 const\cf2 \strokec2  bounds \cf7 \strokec7 =\cf2 \strokec2  \cf9 \strokec9 new\cf2 \strokec2  \cf5 \strokec5 google\cf2 \strokec2 .\cf5 \strokec5 maps\cf2 \strokec2 .\cf5 \strokec5 LatLngBounds\cf2 \strokec2 ();\
+                markers.\cf7 \strokec7 forEach\cf2 \strokec2 (marker \cf7 \strokec7 =>\cf2 \strokec2  bounds.\cf7 \strokec7 extend\cf2 \strokec2 (marker.\cf7 \strokec7 getPosition\cf2 \strokec2 ()));\
+                map.\cf7 \strokec7 fitBounds\cf2 \strokec2 (bounds);\
+            \}\
+        \}\
+\
+        
+\f1\i \cf8 \strokec8 // \uc0\u12510 \u12483 \u12503 \u19978 \u12391 \u29694 \u22312 \u22320 \u12434 \u34920 \u31034 
+\f0\i0 \cf2 \strokec2 \
+        \cf9 \strokec9 function\cf2 \strokec2  \cf7 \strokec7 getCurrentLocationOnMap\cf2 \strokec2 () \{\
+            \cf9 \strokec9 if\cf2 \strokec2  (\cf7 \strokec7 !navigator\cf2 \strokec2 .geolocation) \{\
+                \cf7 \strokec7 showMapStatus\cf2 \strokec2 (\cf6 \strokec6 '\uc0\u20301 \u32622 \u24773 \u22577 \u27231 \u33021 \u12364 \u12469 \u12509 \u12540 \u12488 \u12373 \u12428 \u12390 \u12356 \u12414 \u12379 \u12435 '\cf2 \strokec2 , \cf6 \strokec6 'error'\cf2 \strokec2 );\
+                \cf9 \strokec9 return\cf2 \strokec2 ;\
+            \}\
+\
+            \cf7 \strokec7 navigator\cf2 \strokec2 .geolocation.\cf7 \strokec7 getCurrentPosition\cf2 \strokec2 (\
+                (position) \cf7 \strokec7 =>\cf2 \strokec2  \{\
+                    \cf9 \strokec9 const\cf2 \strokec2  pos \cf7 \strokec7 =\cf2 \strokec2  \{\
+                        \cf4 \strokec4 lat\cf7 \strokec7 :\cf2 \strokec2  position.coords.latitude,\
+                        \cf4 \strokec4 lng\cf7 \strokec7 :\cf2 \strokec2  position.coords.longitude\
+                    \};\
+\
+                    
+\f1\i \cf8 \strokec8 // \uc0\u26082 \u23384 \u12398 \u12518 \u12540 \u12470 \u12540 \u20301 \u32622 \u12510 \u12540 \u12459 \u12540 \u12434 \u21066 \u38500 
+\f0\i0 \cf2 \strokec2 \
+                    \cf9 \strokec9 if\cf2 \strokec2  (userLocationMarker) \{\
+                        userLocationMarker.\cf7 \strokec7 setMap\cf2 \strokec2 (\cf9 \strokec9 null\cf2 \strokec2 );\
+                    \}\
+\
+                    
+\f1\i \cf8 \strokec8 // \uc0\u26032 \u12375 \u12356 \u12518 \u12540 \u12470 \u12540 \u20301 \u32622 \u12510 \u12540 \u12459 \u12540 \u12434 \u20316 \u25104 
+\f0\i0 \cf2 \strokec2 \
+                    userLocationMarker \cf7 \strokec7 =\cf2 \strokec2  \cf9 \strokec9 new\cf2 \strokec2  \cf5 \strokec5 google\cf2 \strokec2 .\cf5 \strokec5 maps\cf2 \strokec2 .\cf5 \strokec5 Marker\cf2 \strokec2 (\{\
+                        \cf4 \strokec4 position\cf7 \strokec7 :\cf2 \strokec2  pos,\
+                        \cf4 \strokec4 map\cf7 \strokec7 :\cf2 \strokec2  map,\
+                        \cf4 \strokec4 title\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 '\uc0\u29694 \u22312 \u22320 '\cf2 \strokec2 ,\
+                        \cf4 \strokec4 icon\cf7 \strokec7 :\cf2 \strokec2  \{\
+                            \cf4 \strokec4 path\cf7 \strokec7 :\cf2 \strokec2  google.maps.SymbolPath.\cf5 \strokec5 CIRCLE\cf2 \strokec2 ,\
+                            \cf4 \strokec4 scale\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 10\cf2 \strokec2 ,\
+                            \cf4 \strokec4 fillColor\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 '#4285F4'\cf2 \strokec2 ,\
+                            \cf4 \strokec4 fillOpacity\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 1\cf2 \strokec2 ,\
+                            \cf4 \strokec4 strokeColor\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 'white'\cf2 \strokec2 ,\
+                            \cf4 \strokec4 strokeWeight\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 2\cf2 \strokec2 \
+                        \}\
+                    \});\
+\
+                    map.\cf7 \strokec7 setCenter\cf2 \strokec2 (pos);\
+                    map.\cf7 \strokec7 setZoom\cf2 \strokec2 (\cf5 \strokec5 15\cf2 \strokec2 );\
+                    \cf7 \strokec7 showMapStatus\cf2 \strokec2 (\cf6 \strokec6 '\uc0\u29694 \u22312 \u22320 \u12434 \u34920 \u31034 \u12375 \u12414 \u12375 \u12383 '\cf2 \strokec2 , \cf6 \strokec6 'success'\cf2 \strokec2 );\
+                \},\
+                () \cf7 \strokec7 =>\cf2 \strokec2  \{\
+                    \cf7 \strokec7 showMapStatus\cf2 \strokec2 (\cf6 \strokec6 '\uc0\u29694 \u22312 \u22320 \u12398 \u21462 \u24471 \u12395 \u22833 \u25943 \u12375 \u12414 \u12375 \u12383 '\cf2 \strokec2 , \cf6 \strokec6 'error'\cf2 \strokec2 );\
+                \}\
+            );\
+        \}\
+\
+        
+\f1\i \cf8 \strokec8 // \uc0\u12510 \u12483 \u12503 \u29992 \u12473 \u12486 \u12540 \u12479 \u12473 \u34920 \u31034 
+\f0\i0 \cf2 \strokec2 \
+        \cf9 \strokec9 function\cf2 \strokec2  \cf7 \strokec7 showMapStatus\cf2 \strokec2 (message, type) \{\
+            \cf9 \strokec9 const\cf2 \strokec2  statusDiv \cf7 \strokec7 =\cf2 \strokec2  \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'map-status'\cf2 \strokec2 );\
+            statusDiv.innerHTML \cf7 \strokec7 =\cf2 \strokec2  `<div class="status-message status-$\{type\}">$\{message\}</div>`;\
+            \
+            \cf7 \strokec7 setTimeout\cf2 \strokec2 (() \cf7 \strokec7 =>\cf2 \strokec2  \{\
+                statusDiv.innerHTML \cf7 \strokec7 =\cf2 \strokec2  \cf6 \strokec6 ''\cf2 \strokec2 ;\
+            \}, \cf5 \strokec5 3000\cf2 \strokec2 );\
+        \}\
+        \cf9 \strokec9 function\cf2 \strokec2  \cf7 \strokec7 switchTab\cf2 \strokec2 (tabName) \{\
+            
+\f1\i \cf8 \strokec8 // \uc0\u12479 \u12502 \u12508 \u12479 \u12531 \u12398 \u12450 \u12463 \u12486 \u12451 \u12502 \u29366 \u24907 \u12434 \u26356 \u26032 
+\f0\i0 \cf2 \strokec2 \
+            \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 querySelectorAll\cf2 \strokec2 (\cf6 \strokec6 '.tab'\cf2 \strokec2 ).\cf7 \strokec7 forEach\cf2 \strokec2 (tab \cf7 \strokec7 =>\cf2 \strokec2  tab.classList.\cf7 \strokec7 remove\cf2 \strokec2 (\cf6 \strokec6 'active'\cf2 \strokec2 ));\
+            event.target.classList.\cf7 \strokec7 add\cf2 \strokec2 (\cf6 \strokec6 'active'\cf2 \strokec2 );\
+\
+            
+\f1\i \cf8 \strokec8 // \uc0\u12479 \u12502 \u12467 \u12531 \u12486 \u12531 \u12484 \u12398 \u34920 \u31034 \u12434 \u26356 \u26032 
+\f0\i0 \cf2 \strokec2 \
+            \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 querySelectorAll\cf2 \strokec2 (\cf6 \strokec6 '.tab-content'\cf2 \strokec2 ).\cf7 \strokec7 forEach\cf2 \strokec2 (content \cf7 \strokec7 =>\cf2 \strokec2  content.classList.\cf7 \strokec7 remove\cf2 \strokec2 (\cf6 \strokec6 'active'\cf2 \strokec2 ));\
+            \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (tabName \cf7 \strokec7 +\cf2 \strokec2  \cf6 \strokec6 '-tab'\cf2 \strokec2 ).classList.\cf7 \strokec7 add\cf2 \strokec2 (\cf6 \strokec6 'active'\cf2 \strokec2 );\
+\
+            
+\f1\i \cf8 \strokec8 // \uc0\u12473 \u12509 \u12483 \u12488 \u19968 \u35239 \u12398 \u22580 \u21512 \u12399 \u34920 \u31034 \u12434 \u26356 \u26032 
+\f0\i0 \cf2 \strokec2 \
+            \cf9 \strokec9 if\cf2 \strokec2  (tabName \cf7 \strokec7 ===\cf2 \strokec2  \cf6 \strokec6 'list'\cf2 \strokec2 ) \{\
+                \cf7 \strokec7 displaySpots\cf2 \strokec2 ();\
+            \} \cf9 \strokec9 else\cf2 \strokec2  \cf9 \strokec9 if\cf2 \strokec2  (tabName \cf7 \strokec7 ===\cf2 \strokec2  \cf6 \strokec6 'map'\cf2 \strokec2  \cf7 \strokec7 &&\cf2 \strokec2  map) \{\
+                
+\f1\i \cf8 \strokec8 // \uc0\u12510 \u12483 \u12503 \u12479 \u12502 \u12364 \u36984 \u25246 \u12373 \u12428 \u12383 \u22580 \u21512 \u12289 \u12510 \u12540 \u12459 \u12540 \u12434 \u26356 \u26032 
+\f0\i0 \cf2 \strokec2 \
+                \cf7 \strokec7 displaySpotsOnMap\cf2 \strokec2 ();\
+            \}\
+        \}\
+\
+        
+\f1\i \cf8 \strokec8 // \uc0\u29694 \u22312 \u22320 \u21462 \u24471 \u27231 \u33021 
+\f0\i0 \cf2 \strokec2 \
+        \cf9 \strokec9 function\cf2 \strokec2  \cf7 \strokec7 getCurrentLocation\cf2 \strokec2 () \{\
+            \cf9 \strokec9 if\cf2 \strokec2  (\cf7 \strokec7 !navigator\cf2 \strokec2 .geolocation) \{\
+                \cf7 \strokec7 showStatus\cf2 \strokec2 (\cf6 \strokec6 '\uc0\u12362 \u20351 \u12356 \u12398 \u12502 \u12521 \u12454 \u12470 \u12399 \u20301 \u32622 \u24773 \u22577 \u27231 \u33021 \u12434 \u12469 \u12509 \u12540 \u12488 \u12375 \u12390 \u12356 \u12414 \u12379 \u12435 '\cf2 \strokec2 , \cf6 \strokec6 'error'\cf2 \strokec2 );\
+                \cf9 \strokec9 return\cf2 \strokec2 ;\
+            \}\
+\
+            \cf9 \strokec9 const\cf2 \strokec2  locationBtn \cf7 \strokec7 =\cf2 \strokec2  \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 querySelector\cf2 \strokec2 (\cf6 \strokec6 '.location-btn'\cf2 \strokec2 );\
+            locationBtn.disabled \cf7 \strokec7 =\cf2 \strokec2  \cf5 \strokec5 true\cf2 \strokec2 ;\
+            locationBtn.textContent \cf7 \strokec7 =\cf2 \strokec2  \cf6 \strokec6 '\uc0\u55357 \u56525  \u20301 \u32622 \u24773 \u22577 \u12434 \u21462 \u24471 \u20013 ...'\cf2 \strokec2 ;\
+\
+            \cf7 \strokec7 navigator\cf2 \strokec2 .geolocation.\cf7 \strokec7 getCurrentPosition\cf2 \strokec2 (\
+                \cf9 \strokec9 async\cf2 \strokec2  \cf9 \strokec9 function\cf2 \strokec2 (position) \{\
+                    \cf9 \strokec9 const\cf2 \strokec2  lat \cf7 \strokec7 =\cf2 \strokec2  position.coords.latitude;\
+                    \cf9 \strokec9 const\cf2 \strokec2  lng \cf7 \strokec7 =\cf2 \strokec2  position.coords.longitude;\
+                    \
+                    \cf9 \strokec9 try\cf2 \strokec2  \{\
+                        
+\f1\i \cf8 \strokec8 // \uc0\u20303 \u25152 \u12434 \u21462 \u24471 \u65288 \u23455 \u38555 \u12398 \u12450 \u12503 \u12522 \u12391 \u12399 Geocoding API\u12434 \u20351 \u29992 \u65289 
+\f0\i0 \cf2 \strokec2 \
+                        \cf9 \strokec9 const\cf2 \strokec2  address \cf7 \strokec7 =\cf2 \strokec2  `\cf6 \strokec6 \uc0\u32239 \u24230 : \cf2 \strokec2 $\{lat.toFixed(6)\}\cf6 \strokec6 , \uc0\u32076 \u24230 : \cf2 \strokec2 $\{lng.toFixed(6)\}`;\
+                        \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'spot-address'\cf2 \strokec2 ).value \cf7 \strokec7 =\cf2 \strokec2  address;\
+                        \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'spot-lat'\cf2 \strokec2 ).value \cf7 \strokec7 =\cf2 \strokec2  lat.\cf7 \strokec7 toFixed\cf2 \strokec2 (\cf5 \strokec5 6\cf2 \strokec2 );\
+                        \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'spot-lng'\cf2 \strokec2 ).value \cf7 \strokec7 =\cf2 \strokec2  lng.\cf7 \strokec7 toFixed\cf2 \strokec2 (\cf5 \strokec5 6\cf2 \strokec2 );\
+                        \cf7 \strokec7 showStatus\cf2 \strokec2 (\cf6 \strokec6 '\uc0\u29694 \u22312 \u22320 \u12434 \u21462 \u24471 \u12375 \u12414 \u12375 \u12383 \u65281 '\cf2 \strokec2 , \cf6 \strokec6 'success'\cf2 \strokec2 );\
+                    \} \cf9 \strokec9 catch\cf2 \strokec2  (error) \{\
+                        \cf7 \strokec7 showStatus\cf2 \strokec2 (\cf6 \strokec6 '\uc0\u20303 \u25152 \u12398 \u21462 \u24471 \u12395 \u22833 \u25943 \u12375 \u12414 \u12375 \u12383 '\cf2 \strokec2 , \cf6 \strokec6 'error'\cf2 \strokec2 );\
+                    \}\
+\
+                    locationBtn.disabled \cf7 \strokec7 =\cf2 \strokec2  \cf5 \strokec5 false\cf2 \strokec2 ;\
+                    locationBtn.innerHTML \cf7 \strokec7 =\cf2 \strokec2  \cf6 \strokec6 '\uc0\u55357 \u56525  \u29694 \u22312 \u22320 \u12434 \u21462 \u24471 '\cf2 \strokec2 ;\
+                \},\
+                \cf9 \strokec9 function\cf2 \strokec2 (error) \{\
+                    \cf9 \strokec9 let\cf2 \strokec2  errorMessage \cf7 \strokec7 =\cf2 \strokec2  \cf6 \strokec6 '\uc0\u20301 \u32622 \u24773 \u22577 \u12398 \u21462 \u24471 \u12395 \u22833 \u25943 \u12375 \u12414 \u12375 \u12383 \u12290 '\cf2 \strokec2 ;\
+                    \cf9 \strokec9 switch\cf2 \strokec2  (error.code) \{\
+                        \cf9 \strokec9 case\cf2 \strokec2  error.\cf5 \strokec5 PERMISSION_DENIED\cf7 \strokec7 :\cf2 \strokec2 \
+                            errorMessage \cf7 \strokec7 =\cf2 \strokec2  \cf6 \strokec6 '\uc0\u20301 \u32622 \u24773 \u22577 \u12398 \u20351 \u29992 \u12364 \u35377 \u21487 \u12373 \u12428 \u12390 \u12356 \u12414 \u12379 \u12435 \u12290 '\cf2 \strokec2 ;\
+                            \cf9 \strokec9 break\cf2 \strokec2 ;\
+                        \cf9 \strokec9 case\cf2 \strokec2  error.\cf5 \strokec5 POSITION_UNAVAILABLE\cf7 \strokec7 :\cf2 \strokec2 \
+                            errorMessage \cf7 \strokec7 =\cf2 \strokec2  \cf6 \strokec6 '\uc0\u20301 \u32622 \u24773 \u22577 \u12364 \u21033 \u29992 \u12391 \u12365 \u12414 \u12379 \u12435 \u12290 '\cf2 \strokec2 ;\
+                            \cf9 \strokec9 break\cf2 \strokec2 ;\
+                        \cf9 \strokec9 case\cf2 \strokec2  error.\cf5 \strokec5 TIMEOUT\cf7 \strokec7 :\cf2 \strokec2 \
+                            errorMessage \cf7 \strokec7 =\cf2 \strokec2  \cf6 \strokec6 '\uc0\u20301 \u32622 \u24773 \u22577 \u12398 \u21462 \u24471 \u12364 \u12479 \u12452 \u12512 \u12450 \u12454 \u12488 \u12375 \u12414 \u12375 \u12383 \u12290 '\cf2 \strokec2 ;\
+                            \cf9 \strokec9 break\cf2 \strokec2 ;\
+                    \}\
+                    \cf7 \strokec7 showStatus\cf2 \strokec2 (errorMessage, \cf6 \strokec6 'error'\cf2 \strokec2 );\
+                    locationBtn.disabled \cf7 \strokec7 =\cf2 \strokec2  \cf5 \strokec5 false\cf2 \strokec2 ;\
+                    locationBtn.innerHTML \cf7 \strokec7 =\cf2 \strokec2  \cf6 \strokec6 '\uc0\u55357 \u56525  \u29694 \u22312 \u22320 \u12434 \u21462 \u24471 '\cf2 \strokec2 ;\
+                \},\
+                \{\
+                    \cf4 \strokec4 enableHighAccuracy\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 true\cf2 \strokec2 ,\
+                    \cf4 \strokec4 timeout\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 10000\cf2 \strokec2 ,\
+                    \cf4 \strokec4 maximumAge\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 300000\cf2 \strokec2 \
+                \}\
+            );\
+        \}\
+\
+        
+\f1\i \cf8 \strokec8 // \uc0\u12473 \u12486 \u12540 \u12479 \u12473 \u12513 \u12483 \u12475 \u12540 \u12472 \u34920 \u31034 
+\f0\i0 \cf2 \strokec2 \
+        \cf9 \strokec9 function\cf2 \strokec2  \cf7 \strokec7 showStatus\cf2 \strokec2 (message, type) \{\
+            \cf9 \strokec9 const\cf2 \strokec2  statusDiv \cf7 \strokec7 =\cf2 \strokec2  \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'status-message'\cf2 \strokec2 );\
+            statusDiv.innerHTML \cf7 \strokec7 =\cf2 \strokec2  `<div class="status-message status-$\{type\}">$\{message\}</div>`;\
+            \
+            \cf7 \strokec7 setTimeout\cf2 \strokec2 (() \cf7 \strokec7 =>\cf2 \strokec2  \{\
+                statusDiv.innerHTML \cf7 \strokec7 =\cf2 \strokec2  \cf6 \strokec6 ''\cf2 \strokec2 ;\
+            \}, \cf5 \strokec5 3000\cf2 \strokec2 );\
+        \}\
+\
+        
+\f1\i \cf8 \strokec8 // \uc0\u12473 \u12509 \u12483 \u12488 \u25237 \u31295 \u20966 \u29702 
+\f0\i0 \cf2 \strokec2 \
+        \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'spot-form'\cf2 \strokec2 ).\cf7 \strokec7 addEventListener\cf2 \strokec2 (\cf6 \strokec6 'submit'\cf2 \strokec2 , \cf9 \strokec9 function\cf2 \strokec2 (e) \{\
+            e.\cf7 \strokec7 preventDefault\cf2 \strokec2 ();\
+\
+            \cf9 \strokec9 const\cf2 \strokec2  formData \cf7 \strokec7 =\cf2 \strokec2  \cf9 \strokec9 new\cf2 \strokec2  \cf5 \strokec5 FormData\cf2 \strokec2 (\cf9 \strokec9 this\cf2 \strokec2 );\
+            \cf9 \strokec9 const\cf2 \strokec2  spotData \cf7 \strokec7 =\cf2 \strokec2  \{\
+                \cf4 \strokec4 id\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 Date\cf2 \strokec2 .\cf7 \strokec7 now\cf2 \strokec2 (),\
+                \cf4 \strokec4 name\cf7 \strokec7 :\cf2 \strokec2  \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'spot-name'\cf2 \strokec2 ).value,\
+                \cf4 \strokec4 type\cf7 \strokec7 :\cf2 \strokec2  \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'spot-type'\cf2 \strokec2 ).value,\
+                \cf4 \strokec4 address\cf7 \strokec7 :\cf2 \strokec2  \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'spot-address'\cf2 \strokec2 ).value,\
+                \cf4 \strokec4 description\cf7 \strokec7 :\cf2 \strokec2  \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'spot-description'\cf2 \strokec2 ).value,\
+                \cf4 \strokec4 rating\cf7 \strokec7 :\cf2 \strokec2  \cf7 \strokec7 parseInt\cf2 \strokec2 (\cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'spot-rating'\cf2 \strokec2 ).value),\
+                \cf4 \strokec4 lat\cf7 \strokec7 :\cf2 \strokec2  \cf7 \strokec7 parseFloat\cf2 \strokec2 (\cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'spot-lat'\cf2 \strokec2 ).value) \cf7 \strokec7 ||\cf2 \strokec2  \cf9 \strokec9 null\cf2 \strokec2 ,\
+                \cf4 \strokec4 lng\cf7 \strokec7 :\cf2 \strokec2  \cf7 \strokec7 parseFloat\cf2 \strokec2 (\cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'spot-lng'\cf2 \strokec2 ).value) \cf7 \strokec7 ||\cf2 \strokec2  \cf9 \strokec9 null\cf2 \strokec2 ,\
+                \cf4 \strokec4 timestamp\cf7 \strokec7 :\cf2 \strokec2  \cf9 \strokec9 new\cf2 \strokec2  \cf5 \strokec5 Date\cf2 \strokec2 ().\cf7 \strokec7 toISOString\cf2 \strokec2 (),\
+                \cf4 \strokec4 poster\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 '\uc0\u12518 \u12540 \u12470 \u12540 '\cf2 \strokec2  \cf7 \strokec7 +\cf2 \strokec2  \cf5 \strokec5 Math\cf2 \strokec2 .\cf7 \strokec7 floor\cf2 \strokec2 (\cf5 \strokec5 Math\cf2 \strokec2 .\cf7 \strokec7 random\cf2 \strokec2 () \cf7 \strokec7 *\cf2 \strokec2  \cf5 \strokec5 1000\cf2 \strokec2 )\
+            \};\
+\
+            restSpots.\cf7 \strokec7 unshift\cf2 \strokec2 (spotData);\
+            \cf7 \strokec7 localStorage\cf2 \strokec2 .\cf7 \strokec7 setItem\cf2 \strokec2 (\cf6 \strokec6 'restSpots'\cf2 \strokec2 , \cf5 \strokec5 JSON\cf2 \strokec2 .\cf7 \strokec7 stringify\cf2 \strokec2 (restSpots));\
+\
+            \cf7 \strokec7 showStatus\cf2 \strokec2 (\cf6 \strokec6 '\uc0\u55356 \u57225  \u20241 \u25001 \u12473 \u12509 \u12483 \u12488 \u12434 \u25237 \u31295 \u12375 \u12414 \u12375 \u12383 \u65281 '\cf2 \strokec2 , \cf6 \strokec6 'success'\cf2 \strokec2 );\
+            \
+            
+\f1\i \cf8 \strokec8 // \uc0\u12501 \u12457 \u12540 \u12512 \u12434 \u12522 \u12475 \u12483 \u12488 
+\f0\i0 \cf2 \strokec2 \
+            \cf9 \strokec9 this\cf2 \strokec2 .\cf7 \strokec7 reset\cf2 \strokec2 ();\
+            \
+            
+\f1\i \cf8 \strokec8 // \uc0\u12510 \u12483 \u12503 \u12364 \u21021 \u26399 \u21270 \u12373 \u12428 \u12390 \u12356 \u12427 \u22580 \u21512 \u12289 \u12510 \u12540 \u12459 \u12540 \u12434 \u26356 \u26032 
+\f0\i0 \cf2 \strokec2 \
+            \cf9 \strokec9 if\cf2 \strokec2  (map) \{\
+                \cf7 \strokec7 displaySpotsOnMap\cf2 \strokec2 ();\
+            \}\
+            \
+            
+\f1\i \cf8 \strokec8 // \uc0\u25968 \u31186 \u24460 \u12395 \u19968 \u35239 \u12479 \u12502 \u12395 \u20999 \u12426 \u26367 \u12360 
+\f0\i0 \cf2 \strokec2 \
+            \cf7 \strokec7 setTimeout\cf2 \strokec2 (() \cf7 \strokec7 =>\cf2 \strokec2  \{\
+                \cf7 \strokec7 switchTab\cf2 \strokec2 (\cf6 \strokec6 'list'\cf2 \strokec2 );\
+                \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 querySelector\cf2 \strokec2 (\cf6 \strokec6 '[onclick="switchTab(\\'list\\')"]'\cf2 \strokec2 ).\cf7 \strokec7 click\cf2 \strokec2 ();\
+            \}, \cf5 \strokec5 2000\cf2 \strokec2 );\
+        \});\
+\
+        
+\f1\i \cf8 \strokec8 // \uc0\u12473 \u12509 \u12483 \u12488 \u19968 \u35239 \u34920 \u31034 
+\f0\i0 \cf2 \strokec2 \
+        \cf9 \strokec9 function\cf2 \strokec2  \cf7 \strokec7 displaySpots\cf2 \strokec2 () \{\
+            \cf9 \strokec9 const\cf2 \strokec2  container \cf7 \strokec7 =\cf2 \strokec2  \cf7 \strokec7 document\cf2 \strokec2 .\cf7 \strokec7 getElementById\cf2 \strokec2 (\cf6 \strokec6 'spots-container'\cf2 \strokec2 );\
+            \
+            \cf9 \strokec9 if\cf2 \strokec2  (restSpots.length \cf7 \strokec7 ===\cf2 \strokec2  \cf5 \strokec5 0\cf2 \strokec2 ) \{\
+                container.innerHTML \cf7 \strokec7 =\cf2 \strokec2  `\
+                    <div class="empty-state">\
+                        <div class="empty-state-icon">\uc0\u55357 \u56525 </div>\
+                        <p>\uc0\u12414 \u12384 \u20241 \u25001 \u12473 \u12509 \u12483 \u12488 \u12364 \u25237 \u31295 \u12373 \u12428 \u12390 \u12356 \u12414 \u12379 \u12435 \u12290 <br>\u26368 \u21021 \u12398 \u25237 \u31295 \u32773 \u12395 \u12394 \u12426 \u12414 \u12375 \u12423 \u12358 \u65281 </p>\
+                    </div>\
+                `;\
+                \cf9 \strokec9 return\cf2 \strokec2 ;\
+            \}\
+\
+            container.innerHTML \cf7 \strokec7 =\cf2 \strokec2  restSpots.\cf7 \strokec7 map\cf2 \strokec2 (spot \cf7 \strokec7 =>\cf2 \strokec2  `\cf6 \strokec6 \
+\pard\pardeftab720\partightenfactor0
+\cf2 \strokec2                 <div class="spot-card">\
+                    <div class="spot-header">\
+                        <div>\
+\pard\pardeftab720\partightenfactor0
+\cf6 \strokec6                             <div class="spot-name">\cf2 \strokec2 $\{spot.name\}\cf6 \strokec6 </div>\
+                            <div class="spot-type">\cf2 \strokec2 $\{spot.type\}\cf6 \strokec6 </div>\
+\pard\pardeftab720\partightenfactor0
+\cf2 \strokec2                         </div>\
+                        <div class="rating">\
+\pard\pardeftab720\partightenfactor0
+\cf6 \strokec6                             \cf2 \strokec2 $\{'\uc0\u11088 '.repeat(spot.rating)\}\cf6 \strokec6 \
+\pard\pardeftab720\partightenfactor0
+\cf2 \strokec2                         </div>\
+                    </div>\
+\pard\pardeftab720\partightenfactor0
+\cf6 \strokec6                     <div class="spot-info">\uc0\u55357 \u56525  \cf2 \strokec2 $\{spot.address\}\cf6 \strokec6 </div>\
+                    <div class="spot-description">\cf2 \strokec2 $\{spot.description\}\cf6 \strokec6 </div>\
+\pard\pardeftab720\partightenfactor0
+\cf2 \strokec2                     <div class="spot-meta">\
+\pard\pardeftab720\partightenfactor0
+\cf6 \strokec6                         <span>\uc0\u25237 \u31295 \u32773 : \cf2 \strokec2 $\{spot.poster\}\cf6 \strokec6 </span>\
+                        <span>\cf2 \strokec2 $\{new Date(spot.timestamp).toLocaleDateString('ja-JP')\}\cf6 \strokec6 </span>\
+\pard\pardeftab720\partightenfactor0
+\cf2 \strokec2                     </div>\
+                </div>\
+\pard\pardeftab720\partightenfactor0
+\cf6 \strokec6             \cf2 \strokec2 `).\cf7 \strokec7 join\cf2 \strokec2 (\cf6 \strokec6 ''\cf2 \strokec2 );\
+        \}\
+\
+        
+\f1\i \cf8 \strokec8 // \uc0\u12469 \u12531 \u12503 \u12523 \u12487 \u12540 \u12479 \u12434 \u36861 \u21152 \u65288 \u21021 \u22238 \u12450 \u12463 \u12475 \u12473 \u26178 \u65289 
+\f0\i0 \cf2 \strokec2 \
+        \cf9 \strokec9 if\cf2 \strokec2  (restSpots.length \cf7 \strokec7 ===\cf2 \strokec2  \cf5 \strokec5 0\cf2 \strokec2 ) \{\
+            \cf9 \strokec9 const\cf2 \strokec2  sampleSpots \cf7 \strokec7 =\cf2 \strokec2  [\
+                \{\
+                    \cf4 \strokec4 id\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 1\cf2 \strokec2 ,\
+                    \cf4 \strokec4 name\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 "\uc0\u28171 \u35895 \u39365 \u21069 \u12473 \u12479 \u12540 \u12496 \u12483 \u12463 \u12473 "\cf2 \strokec2 ,\
+                    \cf4 \strokec4 type\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 "\uc0\u12459 \u12501 \u12455 "\cf2 \strokec2 ,\
+                    \cf4 \strokec4 address\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 "\uc0\u26481 \u20140 \u37117 \u28171 \u35895 \u21306 \u36947 \u29572 \u22338 1-2-3"\cf2 \strokec2 ,\
+                    \cf4 \strokec4 description\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 "Wi-Fi\uc0\u23436 \u20633 \u12289 \u38651 \u28304 \u12354 \u12426 \u12290 \u26397 8\u26178 \u12363 \u12425 \u22812 22\u26178 \u12414 \u12391 \u21942 \u26989 \u12290 \u28151 \u38609 \u12375 \u12420 \u12377 \u12356 \u12364 \u24109 \u25968 \u12364 \u22810 \u12356 \u12290 "\cf2 \strokec2 ,\
+                    \cf4 \strokec4 rating\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 4\cf2 \strokec2 ,\
+                    \cf4 \strokec4 lat\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 35.6580\cf2 \strokec2 , \cf4 \strokec4 lng\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 139.7016\cf2 \strokec2 ,\
+                    \cf4 \strokec4 timestamp\cf7 \strokec7 :\cf2 \strokec2  \cf9 \strokec9 new\cf2 \strokec2  \cf5 \strokec5 Date\cf2 \strokec2 ().\cf7 \strokec7 toISOString\cf2 \strokec2 (),\
+                    \cf4 \strokec4 poster\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 "\uc0\u21942 \u26989 \u22826 \u37070 "\cf2 \strokec2 \
+                \},\
+                \{\
+                    \cf4 \strokec4 id\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 2\cf2 \strokec2 ,\
+                    \cf4 \strokec4 name\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 "\uc0\u26032 \u23487 \u20013 \u22830 \u20844 \u22290 "\cf2 \strokec2 ,\
+                    \cf4 \strokec4 type\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 "\uc0\u20844 \u22290 "\cf2 \strokec2 ,\
+                    \cf4 \strokec4 address\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 "\uc0\u26481 \u20140 \u37117 \u26032 \u23487 \u21306 \u35199 \u26032 \u23487 2-11"\cf2 \strokec2 ,\
+                    \cf4 \strokec4 description\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 "\uc0\u28961 \u26009 \u12391 \u21033 \u29992 \u21487 \u33021 \u12290 \u12505 \u12531 \u12481 \u12364 \u22810 \u25968 \u12354 \u12426 \u12290 \u33258 \u28982 \u35914 \u12363 \u12391 \u27671 \u20998 \u36578 \u25563 \u12395 \u26368 \u36969 \u12290 \u12467 \u12531 \u12499 \u12491 \u12418 \u36817 \u12367 \u12395 \u12354 \u12427 \u12290 "\cf2 \strokec2 ,\
+                    \cf4 \strokec4 rating\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 5\cf2 \strokec2 ,\
+                    \cf4 \strokec4 lat\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 35.6938\cf2 \strokec2 , \cf4 \strokec4 lng\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 139.6917\cf2 \strokec2 ,\
+                    \cf4 \strokec4 timestamp\cf7 \strokec7 :\cf2 \strokec2  \cf9 \strokec9 new\cf2 \strokec2  \cf5 \strokec5 Date\cf2 \strokec2 (\cf5 \strokec5 Date\cf2 \strokec2 .\cf7 \strokec7 now\cf2 \strokec2 () \cf7 \strokec7 -\cf2 \strokec2  \cf5 \strokec5 86400000\cf2 \strokec2 ).\cf7 \strokec7 toISOString\cf2 \strokec2 (),\
+                    \cf4 \strokec4 poster\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 "\uc0\u20241 \u25001 \u33457 \u23376 "\cf2 \strokec2 \
+                \},\
+                \{\
+                    \cf4 \strokec4 id\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 3\cf2 \strokec2 ,\
+                    \cf4 \strokec4 name\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 "\uc0\u26481 \u20140 \u39365 \u20024 \u12398 \u20869 \u12459 \u12501 \u12455 "\cf2 \strokec2 ,\
+                    \cf4 \strokec4 type\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 "\uc0\u12459 \u12501 \u12455 "\cf2 \strokec2 ,\
+                    \cf4 \strokec4 address\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 "\uc0\u26481 \u20140 \u37117 \u21315 \u20195 \u30000 \u21306 \u20024 \u12398 \u20869 1-9-1"\cf2 \strokec2 ,\
+                    \cf4 \strokec4 description\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 "\uc0\u38745 \u12363 \u12394 \u29872 \u22659 \u12391 PC\u20316 \u26989 \u12395 \u26368 \u36969 \u12290 \u12467 \u12531 \u12475 \u12531 \u12488 \u23436 \u20633 \u12290 \u26397 7\u26178 \u12363 \u12425 \u21942 \u26989 \u12290 "\cf2 \strokec2 ,\
+                    \cf4 \strokec4 rating\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 4\cf2 \strokec2 ,\
+                    \cf4 \strokec4 lat\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 35.6812\cf2 \strokec2 , \cf4 \strokec4 lng\cf7 \strokec7 :\cf2 \strokec2  \cf5 \strokec5 139.7671\cf2 \strokec2 ,\
+                    \cf4 \strokec4 timestamp\cf7 \strokec7 :\cf2 \strokec2  \cf9 \strokec9 new\cf2 \strokec2  \cf5 \strokec5 Date\cf2 \strokec2 (\cf5 \strokec5 Date\cf2 \strokec2 .\cf7 \strokec7 now\cf2 \strokec2 () \cf7 \strokec7 -\cf2 \strokec2  \cf5 \strokec5 172800000\cf2 \strokec2 ).\cf7 \strokec7 toISOString\cf2 \strokec2 (),\
+                    \cf4 \strokec4 poster\cf7 \strokec7 :\cf2 \strokec2  \cf6 \strokec6 "\uc0\u21830 \u35527 \u27425 \u37070 "\cf2 \strokec2 \
+                \}\
+            ];\
+            restSpots \cf7 \strokec7 =\cf2 \strokec2  sampleSpots;\
+            \cf7 \strokec7 localStorage\cf2 \strokec2 .\cf7 \strokec7 setItem\cf2 \strokec2 (\cf6 \strokec6 'restSpots'\cf2 \strokec2 , \cf5 \strokec5 JSON\cf2 \strokec2 .\cf7 \strokec7 stringify\cf2 \strokec2 (restSpots));\
+        \}\
+\
+        
+\f1\i \cf8 \strokec8 // \uc0\u21021 \u26399 \u34920 \u31034 
+\f0\i0 \cf2 \strokec2 \
+        \cf7 \strokec7 displaySpots\cf2 \strokec2 ();\
+\
+        
+\f1\i \cf8 \strokec8 // Google Maps API\uc0\u12364 \u35501 \u12415 \u36796 \u12414 \u12428 \u12390 \u12356 \u12394 \u12356 \u22580 \u21512 \u12398 \u12501 \u12457 \u12540 \u12523 \u12496 \u12483 \u12463 
+\f0\i0 \cf2 \strokec2 \
+        \cf7 \strokec7 window\cf2 \strokec2 .initMap \cf7 \strokec7 =\cf2 \strokec2  \cf7 \strokec7 window\cf2 \strokec2 .initMap \cf7 \strokec7 ||\cf2 \strokec2  \cf9 \strokec9 function\cf2 \strokec2 () \{\
+            \cf5 \strokec5 console\cf2 \strokec2 .\cf7 \strokec7 log\cf2 \strokec2 (\cf6 \strokec6 'Google Maps API is loading...'\cf2 \strokec2 );\
+        \};\
+    </\cf4 \strokec4 script\cf2 \strokec2 >\
+</\cf4 \strokec4 body\cf2 \strokec2 >\
+</\cf4 \strokec4 html\cf2 \strokec2 >}
